@@ -1,0 +1,5050 @@
+{
+  "source": "https://www.templeosrs.com/efficiency/skilling.php",
+  "generated": "2026-08-13",
+  "modes": {
+    "MAIN": {
+      "lastUpdated": "21st of April 2026",
+      "skills": {
+        "ATTACK": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 15000,
+              "method": "Bonus XP from Slayer",
+              "direct": false
+            },
+            {
+              "xp": 37224,
+              "rate": 38000,
+              "method": "Bonus XP from Slayer",
+              "direct": false
+            },
+            {
+              "xp": 100000,
+              "rate": 55000,
+              "method": "Bonus XP from Slayer",
+              "direct": false
+            },
+            {
+              "xp": 1000000,
+              "rate": 65000,
+              "method": "Bonus XP from Slayer",
+              "direct": false
+            },
+            {
+              "xp": 1210421,
+              "rate": 315000,
+              "method": "Bonus XP from Slayer",
+              "direct": false
+            },
+            {
+              "xp": 13034431,
+              "rate": 470000,
+              "method": "Bonus XP from Slayer",
+              "direct": true
+            }
+          ]
+        },
+        "DEFENCE": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 455000,
+              "method": "Chinning in Kruk's Dungeon",
+              "direct": true
+            }
+          ]
+        },
+        "STRENGTH": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 15000,
+              "method": "Quests",
+              "direct": false
+            },
+            {
+              "xp": 37224,
+              "rate": 38000,
+              "method": "Bonus XP from Slayer",
+              "direct": false
+            },
+            {
+              "xp": 61512,
+              "rate": 145000,
+              "method": "Bonus XP from Slayer",
+              "direct": false
+            },
+            {
+              "xp": 449428,
+              "rate": 245000,
+              "method": "Bonus XP from Slayer",
+              "direct": false
+            },
+            {
+              "xp": 1986068,
+              "rate": 300000,
+              "method": "Bonus XP from Slayer",
+              "direct": false
+            },
+            {
+              "xp": 6517253,
+              "rate": 335000,
+              "method": "Bonus XP from Slayer",
+              "direct": false
+            },
+            {
+              "xp": 13034431,
+              "rate": 495000,
+              "method": "Bonus XP from Slayer",
+              "direct": true
+            }
+          ]
+        },
+        "RANGED": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 250000,
+              "method": "Bonus XP from Slayer",
+              "direct": false
+            },
+            {
+              "xp": 6517253,
+              "rate": 330000,
+              "method": "Bonus XP from Slayer",
+              "direct": false
+            },
+            {
+              "xp": 13034431,
+              "rate": 1325000,
+              "method": "Chinning maniacal monkeys",
+              "direct": true
+            }
+          ]
+        },
+        "PRAYER": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 1670000,
+              "method": "Dagannoth bones at the chaos altar",
+              "direct": false
+            },
+            {
+              "xp": 737627,
+              "rate": 2000000,
+              "method": "Superior dragon bones at the chaos altar",
+              "direct": true
+            }
+          ]
+        },
+        "COOKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 172800,
+              "method": "1t poison karambwan",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 519100,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 591600,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 663600,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 735700,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 808000,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 880400,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 948100,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 980000,
+              "method": "1t karambwan",
+              "direct": true
+            }
+          ]
+        },
+        "WOODCUTTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 29000,
+              "method": "Quests and trees",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 56000,
+              "method": "2t oaks (average rate)",
+              "direct": true
+            },
+            {
+              "xp": 22406,
+              "rate": 93174,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 41171,
+              "rate": 114728,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 111945,
+              "rate": 127339,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 302288,
+              "rate": 172507,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 814445,
+              "rate": 194022,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 207636,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 221977,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 235000,
+              "method": "1.5t teaks",
+              "direct": true
+            }
+          ]
+        },
+        "FISHING": {
+          "interpolate": true,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 29200,
+              "method": "Quests",
+              "direct": true
+            },
+            {
+              "xp": 14612,
+              "rate": 46592,
+              "method": "3t fly fishing",
+              "direct": true
+            },
+            {
+              "xp": 75127,
+              "rate": 84686,
+              "method": "Drift net fishing (67.7k hunter & 58k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 106046,
+              "rate": 97867,
+              "method": "Drift net fishing (84.7k hunter & 67k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 229685,
+              "rate": 112877,
+              "method": "Drift net fishing (98.7k hunter & 74.9k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 302288,
+              "rate": 128082,
+              "method": "Drift net fishing (112.8k hunter & 83.3k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 593234,
+              "rate": 139313,
+              "method": "Drift net fishing (123k hunter & 90.5k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 132800,
+              "method": "Drift net fishing (123k hunter & 93.3k fishing xp/h) + 2t swordfish & tuna",
+              "direct": true
+            }
+          ]
+        },
+        "FIREMAKING": {
+          "interpolate": true,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 73700,
+              "method": "Colored logs",
+              "direct": true
+            },
+            {
+              "xp": 22406,
+              "rate": 138900,
+              "method": "Teak logs",
+              "direct": true
+            },
+            {
+              "xp": 45529,
+              "rate": 184250,
+              "method": "Arctic pine logs",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 198990,
+              "method": "Maple logs",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 400271,
+              "method": "Artefacts with firemaking (162.4k thieving & 137.1k firemaking xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 522696,
+              "method": "Artefacts with firemaking (193.3k thieving & 176.3k firemaking xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 768800,
+              "method": "Artefacts with firemaking (223.3k thieving & 264.5k firemaking xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 864981,
+              "method": "Artefacts with firemaking (245.2k thieving & 304.7k firemaking xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 947933,
+              "method": "Artefacts with firemaking (258k thieving & 366k firemaking xp/h), scales to firebwan",
+              "direct": true
+            }
+          ]
+        },
+        "CRAFTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 37000,
+              "method": "Leather items",
+              "direct": false
+            },
+            {
+              "xp": 4470,
+              "rate": 139000,
+              "method": "Sapphires",
+              "direct": false
+            },
+            {
+              "xp": 9730,
+              "rate": 187650,
+              "method": "Emeralds",
+              "direct": false
+            },
+            {
+              "xp": 20224,
+              "rate": 236300,
+              "method": "Rubies",
+              "direct": false
+            },
+            {
+              "xp": 50339,
+              "rate": 298850,
+              "method": "Diamonds",
+              "direct": false
+            },
+            {
+              "xp": 368599,
+              "rate": 335230,
+              "method": "Green d'hide bodies",
+              "direct": false
+            },
+            {
+              "xp": 814445,
+              "rate": 378490,
+              "method": "Blue d'hide bodies",
+              "direct": false
+            },
+            {
+              "xp": 1475581,
+              "rate": 421740,
+              "method": "Red d'hide bodies",
+              "direct": false
+            },
+            {
+              "xp": 2951373,
+              "rate": 465000,
+              "method": "Black d'hide bodies",
+              "direct": true
+            }
+          ]
+        },
+        "SMITHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 46500,
+              "method": "Quests",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 490000,
+              "method": "Dolo Blast Furnace gold",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 520000,
+              "method": "Dolo Blast Furnace gold",
+              "direct": true
+            }
+          ]
+        },
+        "MINING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 20000,
+              "method": "Quests",
+              "direct": true
+            },
+            {
+              "xp": 35025,
+              "rate": 50000,
+              "method": "Getting prospector from MLM and celestial ring",
+              "direct": true
+            },
+            {
+              "xp": 393485,
+              "rate": 106540,
+              "method": "3t granite",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 112166,
+              "method": "3t granite",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 116760,
+              "method": "3t granite",
+              "direct": true
+            },
+            {
+              "xp": 8771558,
+              "rate": 119438,
+              "method": "3t granite",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 126000,
+              "method": "3t granite",
+              "direct": true
+            }
+          ]
+        },
+        "HERBLORE": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 11100,
+              "method": "Quests",
+              "direct": true
+            },
+            {
+              "xp": 8025,
+              "rate": 218750,
+              "method": "Serum 207's",
+              "direct": true
+            },
+            {
+              "xp": 123660,
+              "rate": 293750,
+              "method": "Super energies",
+              "direct": true
+            },
+            {
+              "xp": 166636,
+              "rate": 312500,
+              "method": "Super strengths",
+              "direct": true
+            },
+            {
+              "xp": 368599,
+              "rate": 356250,
+              "method": "Super restores",
+              "direct": true
+            },
+            {
+              "xp": 496254,
+              "rate": 375000,
+              "method": "Super defences",
+              "direct": true
+            },
+            {
+              "xp": 668051,
+              "rate": 393750,
+              "method": "Antifire potions",
+              "direct": true
+            },
+            {
+              "xp": 899257,
+              "rate": 406250,
+              "method": "Ranging potions",
+              "direct": true
+            },
+            {
+              "xp": 1336443,
+              "rate": 431250,
+              "method": "Magic potions",
+              "direct": true
+            },
+            {
+              "xp": 1475581,
+              "rate": 535500,
+              "method": "1t stamina potions",
+              "direct": true
+            },
+            {
+              "xp": 2951373,
+              "rate": 577500,
+              "method": "1t extended antifires",
+              "direct": true
+            },
+            {
+              "xp": 3972294,
+              "rate": 630000,
+              "method": "1t anti-venoms",
+              "direct": true
+            },
+            {
+              "xp": 11805606,
+              "rate": 840000,
+              "method": "1t extended super antifires",
+              "direct": true
+            }
+          ]
+        },
+        "AGILITY": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 15100,
+              "method": "Quests",
+              "direct": true
+            },
+            {
+              "xp": 75127,
+              "rate": 35000,
+              "method": "Wilderness Agility Course",
+              "direct": true
+            },
+            {
+              "xp": 123660,
+              "rate": 45000,
+              "method": "Hallowed Sepulchre",
+              "direct": true
+            },
+            {
+              "xp": 333804,
+              "rate": 56300,
+              "method": "Hallowed Sepulchre",
+              "direct": true
+            },
+            {
+              "xp": 899257,
+              "rate": 68900,
+              "method": "Hallowed Sepulchre",
+              "direct": true
+            },
+            {
+              "xp": 2421087,
+              "rate": 79700,
+              "method": "Hallowed Sepulchre",
+              "direct": true
+            },
+            {
+              "xp": 6517253,
+              "rate": 102000,
+              "method": "Hallowed Sepulchre with ancient & forgotten brews",
+              "direct": true
+            }
+          ]
+        },
+        "THIEVING": {
+          "interpolate": true,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 15000,
+              "method": "Quests, fruit stalls",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 80000,
+              "method": "Blackjacking",
+              "direct": true
+            },
+            {
+              "xp": 91721,
+              "rate": 247014,
+              "method": "Artefacts with firemaking (162.4k thieving & 137.1k firemaking xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 295921,
+              "rate": 291617,
+              "method": "Artefacts with firemaking (193.3k thieving & 176.3k firemaking xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 1322779,
+              "rate": 340358,
+              "method": "Artefacts with firemaking (223.3k thieving & 264.5k firemaking xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 4814243,
+              "rate": 378482,
+              "method": "Artefacts with firemaking (245.2k thieving & 304.7k firemaking xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 10999977,
+              "rate": 374790,
+              "method": "Artefacts with Bake Pie (255.6k thieving & 311.7k cooking xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 381266,
+              "method": "Artefacts with Bake Pie after 200m firemaking (260k thieving & 311.7k cooking xp/h)",
+              "direct": true
+            }
+          ]
+        },
+        "SLAYER": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 5000,
+              "method": "Efficient slayer",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 12000,
+              "method": "Efficient Slayer",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 40000,
+              "method": "Efficient Slayer",
+              "direct": true
+            },
+            {
+              "xp": 449428,
+              "rate": 74250,
+              "method": "Efficient Slayer",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 79000,
+              "method": "Efficient Slayer",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 86500,
+              "method": "Efficient Slayer",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 87000,
+              "method": "Efficient Slayer",
+              "direct": true
+            },
+            {
+              "xp": 7195629,
+              "rate": 93000,
+              "method": "Efficient Slayer",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 110900,
+              "method": "Efficient Slayer",
+              "direct": true
+            }
+          ]
+        },
+        "FARMING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 16000,
+              "method": "Quests",
+              "direct": true
+            },
+            {
+              "xp": 32500,
+              "rate": 364000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 575000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 166636,
+              "rate": 841000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 1222000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 605032,
+              "rate": 1428000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 2063000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 2192818,
+              "rate": 2475000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 2611000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 6517253,
+              "rate": 2669000,
+              "method": "Tree runs",
+              "direct": true
+            }
+          ]
+        },
+        "RUNECRAFT": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 13600,
+              "method": "Quests",
+              "direct": true
+            },
+            {
+              "xp": 33210,
+              "rate": 45000,
+              "method": "GotR rewards",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 75400,
+              "method": "Solo mud runes",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 106100,
+              "method": "Solo mud runes",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 200000,
+              "method": "2+1 aether runes",
+              "direct": true
+            }
+          ]
+        },
+        "HUNTER": {
+          "interpolate": true,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 30000,
+              "method": "Varrock museum and birdhouses",
+              "direct": true
+            },
+            {
+              "xp": 2107,
+              "rate": 83000,
+              "method": "Oak birdhouses",
+              "direct": true
+            },
+            {
+              "xp": 7028,
+              "rate": 110000,
+              "method": "Willow birdhouses",
+              "direct": true
+            },
+            {
+              "xp": 20224,
+              "rate": 138000,
+              "method": "Teak birdhouses",
+              "direct": true
+            },
+            {
+              "xp": 55649,
+              "rate": 215112,
+              "method": "Drift net fishing (67.7k hunter & 58.0k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 91721,
+              "rate": 268770,
+              "method": "Drift net fishing (84.7k hunter & 67.0k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 24886,
+              "rate": 293310,
+              "method": "Drift net fishing (98.7k hunter & 74.9k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 343551,
+              "rate": 322424,
+              "method": "Drift net fishing (112.8k hunter & 83.3k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 350697,
+              "method": "Drift net fishing (123.0k hunter & 90.5k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 933979,
+              "rate": 275000,
+              "method": "Drift net fishing (123k hunter & 93.3k fishing xp/h), scales to black chinchompas",
+              "direct": true
+            }
+          ]
+        },
+        "CONSTRUCTION": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 54700,
+              "method": "Low-level furniture",
+              "direct": true
+            },
+            {
+              "xp": 18247,
+              "rate": 200000,
+              "method": "Oak larders",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 290000,
+              "method": "Mahogany bookcases",
+              "direct": true
+            },
+            {
+              "xp": 123660,
+              "rate": 950000,
+              "method": "Mahogany tables",
+              "direct": true
+            },
+            {
+              "xp": 1475581,
+              "rate": 1070000,
+              "method": "Mahogany benches",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 1440000,
+              "method": "2t mahogany flatpacks",
+              "direct": true
+            }
+          ]
+        },
+        "SAILING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 27000,
+              "method": "Quests, Tears of Guthix, Tempor Tantrum",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 45000,
+              "method": "1.5t large shipwrecks with whirlpool's surprise boost",
+              "direct": true
+            },
+            {
+              "xp": 166636,
+              "rate": 100000,
+              "method": "The Jubbly Jive, charting",
+              "direct": true
+            },
+            {
+              "xp": 899257,
+              "rate": 220000,
+              "method": "The Gwenith Glide (camphor hull)",
+              "direct": true
+            },
+            {
+              "xp": 4842295,
+              "rate": 255000,
+              "method": "The Gwenith Glide (rosewood hull) with Spin Flax",
+              "direct": true
+            }
+          ]
+        }
+      }
+    },
+    "IRON": {
+      "lastUpdated": "25th of November 2025",
+      "skills": {
+        "ATTACK": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 186400,
+              "method": "Chally 2 alt tzhaar (rate based on strength and defence such that chally on shared is 1:1)",
+              "direct": true
+            }
+          ]
+        },
+        "DEFENCE": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 768000,
+              "method": "Defensive chinning (378k rate)",
+              "direct": true
+            }
+          ]
+        },
+        "STRENGTH": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 300000,
+              "method": "Chally 2 alt tzhaar",
+              "direct": true
+            }
+          ]
+        },
+        "RANGED": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 17000,
+              "method": "Quests + void",
+              "direct": true
+            },
+            {
+              "xp": 203254,
+              "rate": 565900,
+              "method": "Red chins (448k rate)",
+              "direct": true
+            },
+            {
+              "xp": 449428,
+              "rate": 842800,
+              "method": "Black chins (641k rate)",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 1123600,
+              "method": "Black chins (755k rate)",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 1310100,
+              "method": "Black chins (866k rate)",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 1489400,
+              "method": "Black chins (937k rate)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 1560900,
+              "method": "Black chins (1008k rate)",
+              "direct": true
+            }
+          ]
+        },
+        "PRAYER": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 175900,
+              "method": "Wildy green dragons (340/hr, melees scaled to 600k true rate)",
+              "direct": true
+            }
+          ]
+        },
+        "COOKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 74300,
+              "method": "2t cook fish from wt",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 232200,
+              "method": "Multi Client Shop hop 1t karambwans with alt",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 264800,
+              "method": "Multi Client Shop hop 1t karambwans with alt",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 297400,
+              "method": "Multi Client Shop hop 1t karambwans with alt",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 330000,
+              "method": "Multi Client Shop hop 1t karambwans with alt",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 362600,
+              "method": "Multi Client Shop hop 1t karambwans with alt",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 395200,
+              "method": "Multi Client Shop hop 1t karambwans with alt",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 425600,
+              "method": "Multi Client Shop hop 1t karambwans with alt",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 440000,
+              "method": "Multi Client Shop hop 1t karambwans with alt",
+              "direct": true
+            }
+          ]
+        },
+        "WOODCUTTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 7000,
+              "method": "Trees",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 25000,
+              "method": "Oak trees",
+              "direct": true
+            },
+            {
+              "xp": 22406,
+              "rate": 45000,
+              "method": "Teak trees",
+              "direct": true
+            },
+            {
+              "xp": 75416,
+              "rate": 0,
+              "method": "0 time from wt",
+              "direct": true
+            },
+            {
+              "xp": 368599,
+              "rate": 158600,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 169900,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 182200,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 194000,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 202400,
+              "method": "1.5t redwoods with crystal axe, banking ~80% of logs for artefacts (187.6k wc, 33.7k fm rate)",
+              "direct": true
+            }
+          ]
+        },
+        "FLETCHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 1524300,
+              "method": "Broads at sepulchre, hourlies, mahog homes and zmi",
+              "direct": true
+            }
+          ]
+        },
+        "FISHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 15000,
+              "method": "Quests + Fly fishing",
+              "direct": true
+            },
+            {
+              "xp": 22406,
+              "rate": 32000,
+              "method": "Tempoross for barrel",
+              "direct": true
+            },
+            {
+              "xp": 302288,
+              "rate": 67200,
+              "method": "Aerial for angler",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 115500,
+              "method": "Decant Barblore (93.0k rate)",
+              "direct": true
+            },
+            {
+              "xp": 2951373,
+              "rate": 126400,
+              "method": "Decant Barblore (98.6k rate)",
+              "direct": true
+            },
+            {
+              "xp": 5902831,
+              "rate": 133800,
+              "method": "Decant Barblore (102.2k rate)",
+              "direct": true
+            },
+            {
+              "xp": 10692629,
+              "rate": 138300,
+              "method": "Decant Barblore (104.3k rate)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 141800,
+              "method": "Decant Barblore (107.0k rate)",
+              "direct": true
+            }
+          ]
+        },
+        "FIREMAKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 45000,
+              "method": "Reg, oak, teak logs",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 233900,
+              "method": "World hop wt (223.1k rate)",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 274800,
+              "method": "World hop wt (273.9k rate)",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 317100,
+              "method": "World hop wt (316.0k rate)",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 359300,
+              "method": "World hop wt (358.0k rate)",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 398800,
+              "method": "World hop wt (397.4k rate)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 462400,
+              "method": "World hop wt (420.0k rate)",
+              "direct": true
+            }
+          ]
+        },
+        "CRAFTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 50000,
+              "method": "Quests + celastrus bark & daily bstaves for early gp (~1.5k staves) + no-superglassmake glassblow",
+              "direct": true
+            },
+            {
+              "xp": 333804,
+              "rate": 347700,
+              "method": "Superglassmake, gems from mining cut 0 time with gem bag, misc jewellry, bh xp, diamond amulet (u)",
+              "direct": true
+            },
+            {
+              "xp": 3539592,
+              "rate": 260100,
+              "method": "Lantern lens at zmi",
+              "direct": true
+            },
+            {
+              "xp": 3972294,
+              "rate": 331100,
+              "method": "Light orb at zmi",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 207200,
+              "method": "Light orb at zmi",
+              "direct": true
+            }
+          ]
+        },
+        "SMITHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 72800,
+              "method": "Quests, wt ore + gold",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 350000,
+              "method": "2 client gold",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 375000,
+              "method": "2 client gold",
+              "direct": true
+            }
+          ]
+        },
+        "MINING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 25000,
+              "method": "Quests + 1.5t stars for celestial ring + 3t sandstone (drop all)",
+              "direct": true
+            },
+            {
+              "xp": 27473,
+              "rate": 70600,
+              "method": "3s1g (Keep 1kg)",
+              "direct": true
+            },
+            {
+              "xp": 150872,
+              "rate": 72600,
+              "method": "3s1g (Drop 1kg)",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 17000,
+              "method": "1.5t Daeyalt for 99 rc (505k essence)",
+              "direct": true
+            },
+            {
+              "xp": 1283073,
+              "rate": 99600,
+              "method": "3t gem rocks",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 45200,
+              "method": "MLM for outfit, gem bag, coal bag",
+              "direct": true
+            },
+            {
+              "xp": 4385776,
+              "rate": 108700,
+              "method": "3t gem rocks",
+              "direct": true
+            },
+            {
+              "xp": 11441686,
+              "rate": 90200,
+              "method": "Sandstone for 99 crafting",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 125000,
+              "method": "3t granite",
+              "direct": true
+            }
+          ]
+        },
+        "HERBLORE": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 70000,
+              "method": "Contracts, spirit seeds, kingdom, herbtodt etc",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 76000,
+              "method": "Contracts, spirit seeds, kingdom, herbtodt etc",
+              "direct": true
+            }
+          ]
+        },
+        "AGILITY": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 10000,
+              "method": "Quests",
+              "direct": false
+            },
+            {
+              "xp": 61512,
+              "rate": 45000,
+              "method": "BXP from fishing",
+              "direct": false
+            },
+            {
+              "xp": 123660,
+              "rate": 45000,
+              "method": "BXP from fishing",
+              "direct": false
+            },
+            {
+              "xp": 333804,
+              "rate": 56300,
+              "method": "BXP from fishing",
+              "direct": false
+            },
+            {
+              "xp": 899257,
+              "rate": 66700,
+              "method": "BXP from fishing",
+              "direct": false
+            },
+            {
+              "xp": 1152279,
+              "rate": 69700,
+              "method": "Sepulchre with looting + multiskill, thieving ehp, nail/plank time for bridges (64.0k real time rate)",
+              "direct": true
+            },
+            {
+              "xp": 2421087,
+              "rate": 76600,
+              "method": "Sepulchre with looting + multiskill, thieving ehp, nail/plank time for bridges (72.6k real time rate)",
+              "direct": true
+            },
+            {
+              "xp": 6517253,
+              "rate": 93300,
+              "method": "Sepulchre with looting + multiskill, thieving ehp, nail/plank time for bridges (89.0k real time rate)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 97600,
+              "method": "Sepulchre with looting + multiskill, thieving ehp, nail/plank time for bridges (94.0k real time rate)",
+              "direct": true
+            }
+          ]
+        },
+        "THIEVING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 26000,
+              "method": "Quests + fruit stall",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 80000,
+              "method": "Blackjacking",
+              "direct": true
+            },
+            {
+              "xp": 91721,
+              "rate": 193200,
+              "method": "Artefact + glassblow (152k, 71k rate)",
+              "direct": true
+            },
+            {
+              "xp": 247886,
+              "rate": 219700,
+              "method": "Artefact + glassblow (172k, 71k rate)",
+              "direct": true
+            },
+            {
+              "xp": 668051,
+              "rate": 246200,
+              "method": "Artefact + glassblow (193k, 71k rate)",
+              "direct": true
+            },
+            {
+              "xp": 1798808,
+              "rate": 272700,
+              "method": "Artefact + glassblow (214k, 71k rate)",
+              "direct": true
+            },
+            {
+              "xp": 4842295,
+              "rate": 299200,
+              "method": "Artefact + glassblow (235k, 71k rate)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 381200,
+              "method": "Artefact + glassblow (245k, 71k rate) & banked redwood logs (250k, 305k rate)",
+              "direct": true
+            }
+          ]
+        },
+        "SLAYER": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 5156,
+              "method": "Efficient Slayer + torso, defender, fire cape & turael boosting for early point unlocks",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 16000,
+              "method": "Efficient Slayer (19.9k rate) + quest & misc time",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 21000,
+              "method": "Efficient Slayer (27.4k rate) + quest & misc time",
+              "direct": true
+            },
+            {
+              "xp": 449428,
+              "rate": 23500,
+              "method": "Efficient Slayer (31.5k rate) + quest & misc time",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 24200,
+              "method": "Efficient Slayer (32.4k rate) + quest & misc time",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 27000,
+              "method": "Efficient Slayer (32.3k rate) + quest & misc time",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 33800,
+              "method": "Efficient Slayer (42.2k rate) + quest & misc time",
+              "direct": true
+            },
+            {
+              "xp": 7195629,
+              "rate": 34500,
+              "method": "Efficient Slayer (50.7k rate) + quest & misc time",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 81500,
+              "method": "Efficient slayer + pvm for upgrades, including stored ehp, konar every 50, 0 cox, 850 zulrah, 50 muspah (58.4k rate)",
+              "direct": true
+            }
+          ]
+        },
+        "FARMING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 500000,
+              "method": "Low level trees + giant seaweed",
+              "direct": true
+            },
+            {
+              "xp": 150872,
+              "rate": 66000,
+              "method": "Tithe for seed box + autoweed",
+              "direct": true
+            },
+            {
+              "xp": 407015,
+              "rate": 2000000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 3445600,
+              "method": "Highest xp trees, farming from herblore, contracts etc, 4 years of hardwoods, volcanic ash, hespori",
+              "direct": true
+            }
+          ]
+        },
+        "RUNECRAFT": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 16000,
+              "method": "Quests + Arceuus Favour",
+              "direct": true
+            },
+            {
+              "xp": 33648,
+              "rate": 84600,
+              "method": "1.5t Daeyalt Lavas",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 99600,
+              "method": "1.5t Daeyalt Lavas",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 70000,
+              "method": "GOTR for outfit",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 115000,
+              "method": "1.5t Daeyalt ZMI",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 119100,
+              "method": "1.5t Daeyalt ZMI",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 80100,
+              "method": "1.5t Daeyalt ZMI (123k rate)",
+              "direct": true
+            }
+          ]
+        },
+        "HUNTER": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 136800,
+              "method": "Low tier bh + History quiz",
+              "direct": true
+            },
+            {
+              "xp": 91721,
+              "rate": 192000,
+              "method": "Mahogany bh",
+              "direct": true
+            },
+            {
+              "xp": 668051,
+              "rate": 84400,
+              "method": "Aerial for angler",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 192000,
+              "method": "Mahogany+ bh",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 156900,
+              "method": "Red chins for ranged",
+              "direct": true
+            },
+            {
+              "xp": 2421087,
+              "rate": 207900,
+              "method": "Black chins",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 241000,
+              "method": "Black chins",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 255000,
+              "method": "Average of black chins (260k rate), rumours (240k rate) and birdhouses",
+              "direct": true
+            }
+          ]
+        },
+        "CONSTRUCTION": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 20000,
+              "method": "Planks",
+              "direct": true
+            },
+            {
+              "xp": 18247,
+              "rate": 75000,
+              "method": "Oak larders",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 0,
+              "method": "Bonus xp from wt",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 240000,
+              "method": "Myth cape racks + kingdom mahog homes & some benches/tables",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 279100,
+              "method": "1.5t teak myth capes (421k rate) + kingdom mahogany homes (285k rate), con from sep, & misc time",
+              "direct": true
+            }
+          ]
+        },
+        "SAILING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 5000,
+              "method": "Port tasks & Quests",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 25000,
+              "method": "Barracuda Trials (The Tempor Tantrum)",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 35000,
+              "method": "Large shipwrecks with boost",
+              "direct": true
+            },
+            {
+              "xp": 166636,
+              "rate": 80000,
+              "method": "Barracuda Trials (The Jubbly Jive)",
+              "direct": true
+            },
+            {
+              "xp": 899257,
+              "rate": 195000,
+              "method": "Barracuda Trials (The Gwenith Glide) - Camphor hull",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 225000,
+              "method": "Barracuda Trials (The Gwenith Glide) - Rosewood hull",
+              "direct": true
+            }
+          ]
+        }
+      }
+    },
+    "ULTIMATE_IRON": {
+      "lastUpdated": "3rd of February 2025",
+      "skills": {
+        "ATTACK": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 207800,
+              "method": "Chally TzHaar with 2 alts",
+              "direct": true
+            }
+          ]
+        },
+        "DEFENCE": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 539100,
+              "method": "Defensive chinning (286k defence rate, incl. passive XP)",
+              "direct": true
+            }
+          ]
+        },
+        "STRENGTH": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 300000,
+              "method": "Chally TzHaar with 2 alts",
+              "direct": true
+            }
+          ]
+        },
+        "RANGED": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 21000,
+              "method": "Quests, Pest Control for void",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 533000,
+              "method": "Chinning (478k ranged rate, incl. prayer XP)",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 628000,
+              "method": "Chinning (551k ranged rate, incl. prayer XP)",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 716000,
+              "method": "Chinning (617k ranged rate, incl. prayer XP)",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 801000,
+              "method": "Chinning (678k ranged rate, incl. prayer XP)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 1085000,
+              "method": "Chinning (776k ranged rate, incl. prayer XP)",
+              "direct": true
+            }
+          ]
+        },
+        "PRAYER": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 30000,
+              "method": "Quests, blue dragons",
+              "direct": true
+            },
+            {
+              "xp": 50339,
+              "rate": 50000,
+              "method": "Wilderness green dragons & chaos altar, passive XP from early slayer, DT2",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 122900,
+              "method": "Wilderness green dragons & chaos altar (108.3k prayer rate, incl. defence XP)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 137800,
+              "method": "Wilderness green dragons & chaos altar (108.3k prayer rate, incl. melee XP)",
+              "direct": true
+            }
+          ]
+        },
+        "COOKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 50000,
+              "method": "Quests, sardines, fly fishing",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 211200,
+              "method": "Buying and cooking karambwan with an alt",
+              "direct": true
+            },
+            {
+              "xp": 41171,
+              "rate": 240800,
+              "method": "Buying and cooking karambwan with an alt",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 270400,
+              "method": "Buying and cooking karambwan with an alt",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 300100,
+              "method": "Buying and cooking karambwan with an alt",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 329700,
+              "method": "Buying and cooking karambwan with an alt",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 359300,
+              "method": "Buying and cooking karambwan with an alt",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 385900,
+              "method": "Buying and cooking karambwan with an alt",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 400000,
+              "method": "Buying and cooking karambwan with an alt",
+              "direct": true
+            }
+          ]
+        },
+        "WOODCUTTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 29000,
+              "method": "Monk's Friend and regular trees",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 35500,
+              "method": "2t oaks & burning logs",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 44300,
+              "method": "2t oaks & burning logs",
+              "direct": true
+            },
+            {
+              "xp": 64249,
+              "rate": 130900,
+              "method": "Wintertodt (1.5t teaks rate)",
+              "direct": true
+            },
+            {
+              "xp": 302288,
+              "rate": 75000,
+              "method": "Forestry for the log basket",
+              "direct": true
+            },
+            {
+              "xp": 602288,
+              "rate": 164700,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 168600,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 181100,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 5902831,
+              "rate": 193400,
+              "method": "1.5t teaks",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 204500,
+              "method": "1.5t teaks",
+              "direct": true
+            }
+          ]
+        },
+        "FLETCHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 300000,
+              "method": "Headless arrows",
+              "direct": true
+            },
+            {
+              "xp": 123660,
+              "rate": 880000,
+              "method": "Broad arrows with Sepulchre, hunter, and artefacts",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 980000,
+              "method": "Broad arrows with Sepulchre, hunter, and artefacts",
+              "direct": true
+            }
+          ]
+        },
+        "FISHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 53300,
+              "method": "Quests and 3t fly fishing",
+              "direct": true
+            },
+            {
+              "xp": 83014,
+              "rate": 42700,
+              "method": "Eat-cut barbarian fishing",
+              "direct": true
+            },
+            {
+              "xp": 224466,
+              "rate": 70900,
+              "method": "Eat-cut barbarian fishing",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 92600,
+              "method": "Eat-cut barbarian fishing",
+              "direct": true
+            },
+            {
+              "xp": 2183968,
+              "rate": 153100,
+              "method": "Decant barblore (88.3k fishing rate & 400 caviar/h + potion noting time)",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 169600,
+              "method": "Decant barblore (92.2k fishing rate & 432 caviar/h + potion noting time)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 183000,
+              "method": "Decant barblore (98.2k fishing rate & 456 caviar/h + potion noting time)",
+              "direct": true
+            }
+          ]
+        },
+        "FIREMAKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 7200,
+              "method": "Burning regular logs",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 66500,
+              "method": "2t oaks & burning oak logs",
+              "direct": true
+            },
+            {
+              "xp": 50339,
+              "rate": 80500,
+              "method": "2t oaks & burning oak logs",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 181300,
+              "method": "Dolo Wintertodt (164k firemaking rate, incl. passive & stored XP)",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 215000,
+              "method": "Dolo Wintertodt (193k firemaking rate, incl. passive & stored XP)",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 249500,
+              "method": "Dolo Wintertodt (223k firemaking rate, incl. passive & stored XP)",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 287600,
+              "method": "Dolo Wintertodt (255k firemaking rate, incl. passive & stored XP)",
+              "direct": true
+            },
+            {
+              "xp": 5848876,
+              "rate": 459700,
+              "method": "World-hop Wintertodt (360k firemaking rate, incl. passive & stored XP)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 522000,
+              "method": "World-hop Wintertodt (400k firemaking rate + passive & stored XP)",
+              "direct": true
+            }
+          ]
+        },
+        "CRAFTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 15200,
+              "method": "Quests, Port Phasmatys charters",
+              "direct": true
+            },
+            {
+              "xp": 91721,
+              "rate": 44000,
+              "method": "Port Phasmatys lantern lenses",
+              "direct": true
+            },
+            {
+              "xp": 302288,
+              "rate": 83800,
+              "method": "Charters (2-client hopping)",
+              "direct": true
+            },
+            {
+              "xp": 3972294,
+              "rate": 103800,
+              "method": "Charters (2-client hopping)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 130000,
+              "method": "Dorgesh-Kaan lamps (109k crafting, 81.9k firemaking & 1.6k thieving rate)",
+              "direct": true
+            }
+          ]
+        },
+        "SMITHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 75200,
+              "method": "Quests, Giants' Foundry",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 315000,
+              "method": "Blast Furnace gold (2-client hopping)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 330000,
+              "method": "Blast Furnace gold (2-client hopping)",
+              "direct": true
+            }
+          ]
+        },
+        "MINING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 8000,
+              "method": "Quests",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 59158,
+              "method": "3t iron",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 85500,
+              "method": "3t granite",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 89151,
+              "method": "3t granite",
+              "direct": true
+            },
+            {
+              "xp": 302288,
+              "rate": 97923,
+              "method": "3t granite",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 103751,
+              "method": "3t granite",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 109143,
+              "method": "3t granite",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 40000,
+              "method": "Motherlode Mine for the prospector kit",
+              "direct": true
+            },
+            {
+              "xp": 3808594,
+              "rate": 113287,
+              "method": "3t granite",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 115638,
+              "method": "3t granite",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 125000,
+              "method": "3t granite",
+              "direct": true
+            }
+          ]
+        },
+        "HERBLORE": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 21800,
+              "method": "Quests, lamps, and master farmers",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 38169,
+              "method": "Master farmers",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 40300,
+              "method": "Master farmers, mole, and herbiboar + ToA time for fang",
+              "direct": true
+            }
+          ]
+        },
+        "AGILITY": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 10900,
+              "method": "Bonus XP from fishing (Quests, low-level rooftops)",
+              "direct": false
+            },
+            {
+              "xp": 123660,
+              "rate": 44900,
+              "method": "Bonus XP from fishing (Sepulchre rate)",
+              "direct": false
+            },
+            {
+              "xp": 273742,
+              "rate": 40000,
+              "method": "Seers' rooftop for the graceful outfit",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 48000,
+              "method": "Pollnivneach rooftop for the graceful outfit",
+              "direct": true
+            },
+            {
+              "xp": 1282357,
+              "rate": 65700,
+              "method": "Sepulchre",
+              "direct": true
+            },
+            {
+              "xp": 2421087,
+              "rate": 77500,
+              "method": "Sepulchre looting (76.4k agility rate, incl. passive XP)",
+              "direct": true
+            },
+            {
+              "xp": 6517253,
+              "rate": 92300,
+              "method": "Sepulchre looting (88.1k agility rate, incl. passive XP)",
+              "direct": true
+            }
+          ]
+        },
+        "THIEVING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 26000,
+              "method": "Quests, fruit stalls",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 80000,
+              "method": "Blackjacking",
+              "direct": true
+            },
+            {
+              "xp": 166636,
+              "rate": 130000,
+              "method": "Blackjacking",
+              "direct": true
+            },
+            {
+              "xp": 449428,
+              "rate": 200000,
+              "method": "Blackjacking",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 225000,
+              "method": "Blackjacking",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 245000,
+              "method": "Blackjacking, Pyramid Plunder for a sceptre",
+              "direct": true
+            },
+            {
+              "xp": 7944614,
+              "rate": 339866,
+              "method": "Artefacts with glassblowing (215.3k thieving & 54.6k crafting rate, incl. supply time)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 357725,
+              "method": "Artefacts with glassblowing (215.4k thieving & 78.7k crafting rate, incl. supply time)",
+              "direct": true
+            }
+          ]
+        },
+        "SLAYER": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 7100,
+              "method": "Turael & Konar point boosting for 200 tasks (12.6k avg. slayer rate) + quest and gear time",
+              "direct": true
+            },
+            {
+              "xp": 404857,
+              "rate": 21300,
+              "method": "Konar slayer (19.5k slayer rate)",
+              "direct": true
+            },
+            {
+              "xp": 668051,
+              "rate": 16400,
+              "method": "Nieve slayer (33.2k slayer rate) + quest time and unlocks",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 38300,
+              "method": "Nieve slayer (33.8k slayer rate)",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 42400,
+              "method": "Duradel slayer (33.9k slayer rate)",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 58300,
+              "method": "Duradel slayer (35.6k slayer rate)",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 36800,
+              "method": "Duradel slayer (33.7k slayer rate) + PVM time",
+              "direct": true
+            },
+            {
+              "xp": 7195629,
+              "rate": 63000,
+              "method": "Duradel slayer (38.6k slayer rate)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 71800,
+              "method": "Duradel slayer (43.3k slayer rate) + passive & stored XP, PVM upgrades, and supply time)",
+              "direct": true
+            }
+          ]
+        },
+        "FARMING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 115000,
+              "method": "Quests, low-level trees",
+              "direct": true
+            },
+            {
+              "xp": 313818,
+              "rate": 65000,
+              "method": "Tithe Farm rewards",
+              "direct": true
+            },
+            {
+              "xp": 496254,
+              "rate": 800000,
+              "method": "Tree runs from mole seeds",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 1090000,
+              "method": "Tree runs from mole seeds",
+              "direct": true
+            }
+          ]
+        },
+        "RUNECRAFT": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 13100,
+              "method": "Quests",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 36100,
+              "method": "GotR small teams / dolos (35.2k runecraft rate + passive XP & looting time)",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 53000,
+              "method": "GotR small teams / dolos (43.2k runecraft rate + passive XP & looting time)",
+              "direct": true
+            },
+            {
+              "xp": 449428,
+              "rate": 58300,
+              "method": "GotR small teams / dolos (47.5k runecraft rate + passive XP & looting time)",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 59900,
+              "method": "GotR small teams / solos (56.1k runecraft rate + passive XP & looting time)",
+              "direct": true
+            },
+            {
+              "xp": 1475581,
+              "rate": 60600,
+              "method": "GotR small teams / solos (56.7k runecraft rate + passive XP & looting time)",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 74400,
+              "method": "GotR small teams / solos (69.5k runecraft rate + passive XP & looting time)",
+              "direct": true
+            },
+            {
+              "xp": 8771558,
+              "rate": 78600,
+              "method": "GotR small teams / solos (73.4k runecraft rate + passive XP & looting time)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 76000,
+              "method": "GotR small teams / solos (77.0k runecraft rate + looting time)",
+              "direct": true
+            }
+          ]
+        },
+        "HUNTER": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 72200,
+              "method": "Low-level birdhouses",
+              "direct": true
+            },
+            {
+              "xp": 91721,
+              "rate": 103800,
+              "method": "Mahogany birdhouses, red salamanders",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 104600,
+              "method": "Red chinchompas",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 158300,
+              "method": "Red chinchompas",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 183300,
+              "method": "Red chinchompas",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 235000,
+              "method": "Hunters’ Rumours, red chinchompas for ranged",
+              "direct": true
+            }
+          ]
+        },
+        "CONSTRUCTION": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 3800,
+              "method": "Quests, low-level furniture",
+              "direct": true
+            },
+            {
+              "xp": 4470,
+              "rate": 0,
+              "method": "Dolo Wintertodt",
+              "direct": true
+            },
+            {
+              "xp": 223678,
+              "rate": 128100,
+              "method": "1.5t teaks & Mahogany Homes (107k base rate, no plank sack)",
+              "direct": true
+            },
+            {
+              "xp": 508945,
+              "rate": 138400,
+              "method": "1.5t teaks & Mahogany Homes (114k base rate)",
+              "direct": true
+            },
+            {
+              "xp": 1336443,
+              "rate": 144600,
+              "method": "1.5t teaks & Mahogany Homes (119k base rate)",
+              "direct": true
+            },
+            {
+              "xp": 1475581,
+              "rate": 219944,
+              "method": "1.5t teaks & mythical capes (125k base rate)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 250500,
+              "method": "1.5t mahogany MH with Plank Make (175k construction & 61.7k woodcutting rate)",
+              "direct": true
+            }
+          ]
+        },
+        "SAILING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 5000,
+              "method": "Port tasks & Quests",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 25000,
+              "method": "Barracuda Trials (The Tempor Tantrum)",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 35000,
+              "method": "Large shipwrecks with boost",
+              "direct": true
+            },
+            {
+              "xp": 166636,
+              "rate": 80000,
+              "method": "Barracuda Trials (The Jubbly Jive)",
+              "direct": true
+            },
+            {
+              "xp": 899257,
+              "rate": 195000,
+              "method": "Barracuda Trials (The Gwenith Glide) - Camphor hull",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 225000,
+              "method": "Barracuda Trials (The Gwenith Glide) - Rosewood hull",
+              "direct": true
+            }
+          ]
+        }
+      }
+    },
+    "LEVEL_3": {
+      "lastUpdated": "27th of February 2026",
+      "skills": {
+        "COOKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 172800,
+              "method": "1t poison karambwan",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 519100,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 591600,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 663600,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 735700,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 808000,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 880400,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 948100,
+              "method": "1t karambwan",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 980000,
+              "method": "1t karambwan",
+              "direct": true
+            }
+          ]
+        },
+        "WOODCUTTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 8000,
+              "method": "Quests (Monks friend, Enlightened journey, Children of the Sun + The Ribbiting Tale of a Lily Pad Labour Dispute, and Gertrude's Cat + Icthlarin's Little Helper)",
+              "direct": true
+            },
+            {
+              "xp": 9500,
+              "rate": 56000,
+              "method": "2t oaks + Mithril/Adamant felling axe",
+              "direct": true
+            },
+            {
+              "xp": 22406,
+              "rate": 93170,
+              "method": "1.5t teaks + Adamant felling axe",
+              "direct": true
+            },
+            {
+              "xp": 41171,
+              "rate": 114724,
+              "method": "1.5t teaks + Rune felling axe",
+              "direct": true
+            },
+            {
+              "xp": 111945,
+              "rate": 127335,
+              "method": "1.5t teaks + Rune felling axe",
+              "direct": true
+            },
+            {
+              "xp": 302288,
+              "rate": 172502,
+              "method": "1.5t teaks + Dragon felling axe",
+              "direct": true
+            },
+            {
+              "xp": 814445,
+              "rate": 186565,
+              "method": "1.5t teaks + Dragon felling axe",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 199286,
+              "method": "1.5t teaks + Dragon felling axe",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 212789,
+              "method": "1.5t teaks + Dragon felling axe",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 225000,
+              "method": "1.5t teaks + Dragon felling axe",
+              "direct": true
+            }
+          ]
+        },
+        "FISHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 29200,
+              "method": "Quests",
+              "direct": true
+            },
+            {
+              "xp": 14612,
+              "rate": 46592,
+              "method": "3t fly fishing",
+              "direct": true
+            },
+            {
+              "xp": 75127,
+              "rate": 84686,
+              "method": "Drift net fishing (67.7k hunter & 58k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 106046,
+              "rate": 97867,
+              "method": "Drift net fishing (84.7k hunter & 67k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 229685,
+              "rate": 112877,
+              "method": "Drift net fishing (98.7k hunter & 74.9k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 302288,
+              "rate": 128082,
+              "method": "Drift net fishing (112.8k hunter & 83.3k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 593234,
+              "rate": 139313,
+              "method": "Drift net fishing (123k hunter & 90.5k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 120000,
+              "method": "Drift net fishing (123k hunter & 93.3k fishing xp/h) + 2t swordfish & tuna",
+              "direct": true
+            }
+          ]
+        },
+        "FIREMAKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 58960,
+              "method": "Logs",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 88440,
+              "method": "Oak logs",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 132660,
+              "method": "Willow logs",
+              "direct": true
+            },
+            {
+              "xp": 22406,
+              "rate": 154770,
+              "method": "Teak logs",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 198990,
+              "method": "Maple logs",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 365272,
+              "method": "Firebwan (Mahogany logs) - 232k firemaking, 240k cooking",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 469636,
+              "method": "Firebwan (Yew logs) - 298k firemaking, 265k cooking",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 704569,
+              "method": "Firebwan (Magic logs) - 448k firemaking, 304k cooking",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 794566,
+              "method": "Firebwan (Redwood logs) - 505k firemaking, 353.5k cooking",
+              "direct": true
+            }
+          ]
+        },
+        "CRAFTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 37000,
+              "method": "Leather items",
+              "direct": true
+            },
+            {
+              "xp": 4470,
+              "rate": 139000,
+              "method": "Sapphires",
+              "direct": true
+            },
+            {
+              "xp": 9730,
+              "rate": 187650,
+              "method": "Emeralds",
+              "direct": true
+            },
+            {
+              "xp": 20224,
+              "rate": 236300,
+              "method": "Rubies",
+              "direct": true
+            },
+            {
+              "xp": 50339,
+              "rate": 298850,
+              "method": "Diamonds",
+              "direct": true
+            },
+            {
+              "xp": 368599,
+              "rate": 335230,
+              "method": "Green d'hide bodies",
+              "direct": true
+            },
+            {
+              "xp": 814445,
+              "rate": 378490,
+              "method": "Blue d'hide bodies",
+              "direct": true
+            },
+            {
+              "xp": 1475581,
+              "rate": 421740,
+              "method": "Red d'hide bodies",
+              "direct": true
+            },
+            {
+              "xp": 2951373,
+              "rate": 465000,
+              "method": "Black d'hide bodies",
+              "direct": true
+            }
+          ]
+        },
+        "SMITHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 47450,
+              "method": "Quests (The Knight's Sword, Sleeping Giants, and Elemental Workshop I)",
+              "direct": true
+            },
+            {
+              "xp": 23725,
+              "rate": 116000,
+              "method": "Iron Platebodies w/ alt",
+              "direct": true
+            },
+            {
+              "xp": 83014,
+              "rate": 174000,
+              "method": "Steel platebodies w/ alt",
+              "direct": true
+            },
+            {
+              "xp": 605032,
+              "rate": 232000,
+              "method": "Mithril platebodies w/ alt",
+              "direct": true
+            },
+            {
+              "xp": 4385776,
+              "rate": 290000,
+              "method": "Adamant platebodies w/ alt",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 520000,
+              "method": "Dolo Blast Furnace gold",
+              "direct": true
+            }
+          ]
+        },
+        "MINING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 24500,
+              "method": "Quests (Client of Kourend + X Marks the Spot + The Forsaken Tower, Doric's Quest, Plague City, The Dig Site + Rune Mysteries + Goblin Diplomacy + The Lost Tribe)",
+              "direct": true
+            },
+            {
+              "xp": 22406,
+              "rate": 46500,
+              "method": "Mlm for outfit / Stars for ring",
+              "direct": true
+            },
+            {
+              "xp": 449428,
+              "rate": 97103,
+              "method": "3t4g at Desert Quarry",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 101969,
+              "method": "3t4g at Desert Quarry",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 106969,
+              "method": "3t4g at Desert Quarry",
+              "direct": true
+            },
+            {
+              "xp": 8771558,
+              "rate": 108580,
+              "method": "3t4g at Desert Quarry",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 115503,
+              "method": "3t4g at Desert Quarry",
+              "direct": true
+            }
+          ]
+        },
+        "HERBLORE": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 6000,
+              "method": "Quests (Druidic Ritual + Jungle Potion, The Dig Site)",
+              "direct": true
+            },
+            {
+              "xp": 3025,
+              "rate": 125000,
+              "method": "Strength potions",
+              "direct": true
+            },
+            {
+              "xp": 30408,
+              "rate": 218750,
+              "method": "Prayer potions",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 250000,
+              "method": "Super attack potions",
+              "direct": true
+            },
+            {
+              "xp": 123660,
+              "rate": 293750,
+              "method": "Super energies",
+              "direct": true
+            },
+            {
+              "xp": 166636,
+              "rate": 312500,
+              "method": "Super strengths",
+              "direct": true
+            },
+            {
+              "xp": 368599,
+              "rate": 356250,
+              "method": "Super restores",
+              "direct": true
+            },
+            {
+              "xp": 496254,
+              "rate": 375000,
+              "method": "Super defences",
+              "direct": true
+            },
+            {
+              "xp": 668051,
+              "rate": 393750,
+              "method": "Antifire potions",
+              "direct": true
+            },
+            {
+              "xp": 899257,
+              "rate": 406250,
+              "method": "Ranging potions",
+              "direct": true
+            },
+            {
+              "xp": 1336443,
+              "rate": 431250,
+              "method": "Magic potions",
+              "direct": true
+            },
+            {
+              "xp": 1475581,
+              "rate": 535500,
+              "method": "1t stamina potions",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 810000,
+              "method": "Ancient brew artefacts - 195k thieving, 270k herblore",
+              "direct": true
+            },
+            {
+              "xp": 5902831,
+              "rate": 660000,
+              "method": "Forgotten +Ancient brew artefacts - 205k thieving, 300k herblore",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 644841,
+              "method": "Forgotten + Ancient brew artefacts - 220k thieving, 300k herblore",
+              "direct": true
+            }
+          ]
+        },
+        "AGILITY": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 9000,
+              "method": "Draynor Village Course",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 11000,
+              "method": "Al Kharid Agility Course",
+              "direct": true
+            },
+            {
+              "xp": 7842,
+              "rate": 14000,
+              "method": "Varrock Agility Course",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 28000,
+              "method": "Shayzien Agility Course",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 34000,
+              "method": "Falador Agility Course",
+              "direct": true
+            },
+            {
+              "xp": 166636,
+              "rate": 44000,
+              "method": "Seers' Village Agility Course",
+              "direct": true
+            },
+            {
+              "xp": 449428,
+              "rate": 56000,
+              "method": "Pollnivneach Agility Course",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 59000,
+              "method": "Pollnivneach Agility Course",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 66000,
+              "method": "Ardougne Agility Course",
+              "direct": true
+            },
+            {
+              "xp": 9684577,
+              "rate": 70000,
+              "method": "Ardougne Agility Course",
+              "direct": true
+            }
+          ]
+        },
+        "THIEVING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 15505,
+              "method": "Quests (Gertrude’s Cat + Icthlarin's Little Helper + Ratcatchers Plague City + Biohazard, Tribal Totem, Hazeel Cult, The Feud, X Marks the Spot + Client of Kourend + The Queen of Thieves, Shield of Arrav + Children of the Sun + Ethically Acquired Antiquities + Death on the Isle)",
+              "direct": true
+            },
+            {
+              "xp": 46525,
+              "rate": 39000,
+              "method": "Fruit Stall",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 55000,
+              "method": "Blackjacking",
+              "direct": true
+            },
+            {
+              "xp": 91721,
+              "rate": 210000,
+              "method": "Artefacts with firemaking (130k thieving & 140k firemaking)",
+              "direct": true
+            },
+            {
+              "xp": 293865,
+              "rate": 243000,
+              "method": "Artefacts with firemaking (150k thieving & 180k firemaking)",
+              "direct": true
+            },
+            {
+              "xp": 1309988,
+              "rate": 291000,
+              "method": "Artefacts with firemaking (180k thieving & 270k firemaking)",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 375000,
+              "method": "Artefacts with firemaking (205k thieving & 360k firemaking)",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 411393,
+              "method": "Artefacts with firemaking (225k thieving & 360k firemaking)",
+              "direct": true
+            }
+          ]
+        },
+        "FARMING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 24000,
+              "method": "Quests, bagged plants, and low-level trees",
+              "direct": true
+            },
+            {
+              "xp": 17470,
+              "rate": 360000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 569000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 166636,
+              "rate": 831000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 1198000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 605032,
+              "rate": 1361000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 2014000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 2192818,
+              "rate": 2167000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 2192818,
+              "rate": 2361000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 2421000,
+              "method": "Tree runs",
+              "direct": true
+            },
+            {
+              "xp": 6517253,
+              "rate": 2480000,
+              "method": "Tree runs",
+              "direct": true
+            }
+          ]
+        },
+        "RUNECRAFT": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 7000,
+              "method": "Quests (X Marks the Spot + Client of Kourend + The Ascent of Arceuus, Rune Mysteries + Enter the Abyss + Temple of the Eye)",
+              "direct": true
+            },
+            {
+              "xp": 6291,
+              "rate": 95000,
+              "method": "1+1 lava runes w/o colossal pouch",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 40000,
+              "method": "GotR for needle",
+              "direct": true
+            },
+            {
+              "xp": 1629200,
+              "rate": 95000,
+              "method": "1+1 lava runes w/o colossal pouch",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 145000,
+              "method": "1+1 lava runes w/ colossal pouch",
+              "direct": true
+            }
+          ]
+        },
+        "HUNTER": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 30080,
+              "method": "Varrock museum and birdhouses",
+              "direct": true
+            },
+            {
+              "xp": 2107,
+              "rate": 82849,
+              "method": "Oak birdhouses",
+              "direct": true
+            },
+            {
+              "xp": 7028,
+              "rate": 110466,
+              "method": "Willow birdhouses",
+              "direct": true
+            },
+            {
+              "xp": 20224,
+              "rate": 138082,
+              "method": "Teak birdhouses",
+              "direct": true
+            },
+            {
+              "xp": 55649,
+              "rate": 215112,
+              "method": "Drift net fishing (67.7k hunter & 58.0k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 91721,
+              "rate": 268770,
+              "method": "Drift net fishing (84.7k hunter & 67.0k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 247886,
+              "rate": 293310,
+              "method": "Drift net fishing (98.7k hunter & 74.9k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 343551,
+              "rate": 322424,
+              "method": "Drift net fishing (112.8k hunter & 83.3k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 350697,
+              "method": "Drift net fishing (123.0k hunter & 90.5k fishing xp/h)",
+              "direct": true
+            },
+            {
+              "xp": 933979,
+              "rate": 275000,
+              "method": "Drift net fishing (123k hunter & 93.3k fishing xp/h), scales to black chinchompas",
+              "direct": true
+            }
+          ]
+        },
+        "CONSTRUCTION": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 54700,
+              "method": "Low-level furniture",
+              "direct": true
+            },
+            {
+              "xp": 18247,
+              "rate": 200000,
+              "method": "Oak larders",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 290000,
+              "method": "Mahogany bookcases",
+              "direct": true
+            },
+            {
+              "xp": 123660,
+              "rate": 950000,
+              "method": "Mahogany tables",
+              "direct": true
+            },
+            {
+              "xp": 1475581,
+              "rate": 1070000,
+              "method": "Mahogany benches",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 1440000,
+              "method": "2t Mahogany Flatpacks",
+              "direct": true
+            }
+          ]
+        },
+        "SAILING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 5000,
+              "method": "Port tasks & Quests",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 25000,
+              "method": "Barracuda Trials (The Tempor Tantrum)",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 35000,
+              "method": "1.5t Large Shipwrecks w/ Whirlpool Surprise boost",
+              "direct": true
+            },
+            {
+              "xp": 166636,
+              "rate": 85000,
+              "method": "Jubbly Jive/Charting",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 145000,
+              "method": "1.5t Mercenary shipwrecks w/ Whirlpool Surprise",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 808060,
+              "method": "Complete Charting w/ Alt Boat",
+              "direct": true
+            },
+            {
+              "xp": 1614451,
+              "rate": 160000,
+              "method": "1.5t Fremennik Shipwrecks w/Horizon's Lure",
+              "direct": true
+            },
+            {
+              "xp": 2673114,
+              "rate": 200000,
+              "method": "1.5t Merchant Shipwrecks",
+              "direct": true
+            }
+          ]
+        }
+      }
+    },
+    "F2P": {
+      "lastUpdated": "25th of March 2025",
+      "skills": {
+        "ATTACK": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 12000,
+              "method": "Vampyre Slayer",
+              "direct": true
+            },
+            {
+              "xp": 4825,
+              "rate": 30000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 90000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            }
+          ]
+        },
+        "DEFENCE": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 90000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            }
+          ]
+        },
+        "STRENGTH": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 12000,
+              "method": "Dragon Slayer",
+              "direct": true
+            },
+            {
+              "xp": 18650,
+              "rate": 25000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 40500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 50339,
+              "rate": 43500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 75127,
+              "rate": 49000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 123660,
+              "rate": 52000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 166636,
+              "rate": 55000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 58000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 407015,
+              "rate": 61000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 547953,
+              "rate": 66500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 899257,
+              "rate": 69500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 1336443,
+              "rate": 72500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 75500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 2951373,
+              "rate": 78500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 4385776,
+              "rate": 84000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 7195629,
+              "rate": 87000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 9684577,
+              "rate": 90000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            }
+          ]
+        },
+        "RANGED": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 8000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 30000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 20224,
+              "rate": 34000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 33648,
+              "rate": 40500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 55649,
+              "rate": 44500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 91721,
+              "rate": 48500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 150872,
+              "rate": 52500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 56500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 449428,
+              "rate": 63000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 66500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 1210421,
+              "rate": 70500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 74500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 78500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 85500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 8771558,
+              "rate": 89500,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 90000,
+              "method": "Castle Wars Alt. Killing",
+              "direct": true
+            }
+          ]
+        },
+        "PRAYER": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 160000,
+              "method": "Bury Big bones & Vile ashes during melees",
+              "direct": true
+            }
+          ]
+        },
+        "COOKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 130000,
+              "method": "1t Beef",
+              "direct": true
+            },
+            {
+              "xp": 22406,
+              "rate": 450000,
+              "method": "Wines with Failing",
+              "direct": true
+            },
+            {
+              "xp": 605032,
+              "rate": 500000,
+              "method": "Wines 100% Success Rate",
+              "direct": true
+            }
+          ]
+        },
+        "WOODCUTTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 8365,
+              "method": "4t trees",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 35000,
+              "method": "2t Oaks (steel axe)",
+              "direct": true
+            },
+            {
+              "xp": 5018,
+              "rate": 45000,
+              "method": "2t oaks (mith axe)",
+              "direct": true
+            },
+            {
+              "xp": 14833,
+              "rate": 60000,
+              "method": "2t oaks (addy axe)",
+              "direct": true
+            },
+            {
+              "xp": 41171,
+              "rate": 80000,
+              "method": "2t oaks (rune axe)",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 98000,
+              "method": "2t oaks (rune axe)",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 105000,
+              "method": "2t oaks (100% success)",
+              "direct": true
+            }
+          ]
+        },
+        "FISHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 3000,
+              "method": "Shrimp",
+              "direct": true
+            },
+            {
+              "xp": 388,
+              "rate": 5000,
+              "method": "Sardine & Herring",
+              "direct": true
+            },
+            {
+              "xp": 1154,
+              "rate": 12000,
+              "method": "Sardine & Herring",
+              "direct": true
+            },
+            {
+              "xp": 4470,
+              "rate": 21000,
+              "method": "Sardine & Herring",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 41000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 50000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 58000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 65000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 71000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 78000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 5902831,
+              "rate": 84000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 90000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            }
+          ]
+        },
+        "FIREMAKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 20000,
+              "method": "Logs @ GE w/scatter",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 40000,
+              "method": "Oak logs @ GE w/scatter",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 100000,
+              "method": "Willow logs @ GE w/scatter",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 195750,
+              "method": "Maple logs @ GE w/scatter",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 293625,
+              "method": "Yew logs @ GE w/scatter",
+              "direct": true
+            }
+          ]
+        },
+        "CRAFTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 37000,
+              "method": "Leather",
+              "direct": true
+            },
+            {
+              "xp": 4470,
+              "rate": 139000,
+              "method": "Sapphires",
+              "direct": true
+            },
+            {
+              "xp": 9730,
+              "rate": 187650,
+              "method": "Emeralds",
+              "direct": true
+            },
+            {
+              "xp": 20224,
+              "rate": 236300,
+              "method": "Rubies",
+              "direct": true
+            },
+            {
+              "xp": 50339,
+              "rate": 298850,
+              "method": "Diamonds",
+              "direct": true
+            }
+          ]
+        },
+        "SMITHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 38175,
+              "method": "Knight's Sword",
+              "direct": true
+            },
+            {
+              "xp": 12725,
+              "rate": 59970,
+              "method": "Bronze Platebodies w/ alt",
+              "direct": true
+            },
+            {
+              "xp": 18247,
+              "rate": 119950,
+              "method": "Iron Platebodies w/ alt",
+              "direct": true
+            },
+            {
+              "xp": 83014,
+              "rate": 179900,
+              "method": "Steel Platebodies w/ alt",
+              "direct": true
+            },
+            {
+              "xp": 605032,
+              "rate": 239900,
+              "method": "Mithril Platebodies w/ alt",
+              "direct": true
+            },
+            {
+              "xp": 4385776,
+              "rate": 300000,
+              "method": "Adamant Platebodies w/ alt",
+              "direct": true
+            }
+          ]
+        },
+        "MINING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 4000,
+              "method": "Tin/copper",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 50750,
+              "method": "3t Iron w/ Cake (All Rocks)",
+              "direct": true
+            },
+            {
+              "xp": 5018,
+              "rate": 53600,
+              "method": "3t Iron w/ Cake (All Rocks)",
+              "direct": true
+            },
+            {
+              "xp": 14833,
+              "rate": 57550,
+              "method": "3t Iron w/ Cake (All Rocks)",
+              "direct": true
+            },
+            {
+              "xp": 41171,
+              "rate": 60900,
+              "method": "3t Iron w/ Cake (Adjacent Rocks)",
+              "direct": true
+            },
+            {
+              "xp": 302288,
+              "rate": 65000,
+              "method": "3t Iron w/ Cake (Adjacent Rocks) or 3.5t Iron w/ Superheat",
+              "direct": true
+            }
+          ]
+        },
+        "RUNECRAFT": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 75000,
+              "method": "Dolo Pvp World Body Tiaras",
+              "direct": true
+            }
+          ]
+        }
+      }
+    },
+    "F2P_IRON": {
+      "lastUpdated": "25th of October 2025",
+      "skills": {
+        "ATTACK": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 12000,
+              "method": "Vampyre Slayer",
+              "direct": true
+            },
+            {
+              "xp": 4825,
+              "rate": 14000,
+              "method": "Minotaurs",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 31200,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 36000,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 40600,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 43000,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 48600,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 49600,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 50700,
+              "method": "Hill Giants + 23m Ogresses",
+              "direct": true
+            }
+          ]
+        },
+        "DEFENCE": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 12000,
+              "method": "Dragon Slayer",
+              "direct": true
+            },
+            {
+              "xp": 18650,
+              "rate": 20000,
+              "method": "Longrange shortbow at ~70 ranged",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 50700,
+              "method": "Hill Giants + 23m Ogresses",
+              "direct": true
+            }
+          ]
+        },
+        "STRENGTH": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 12000,
+              "method": "Dragon Slayer",
+              "direct": true
+            },
+            {
+              "xp": 18650,
+              "rate": 14000,
+              "method": "Cows/Minotaurs",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 23300,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 27300,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 32100,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 36700,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 42000,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 44800,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 5346332,
+              "rate": 46700,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 8771558,
+              "rate": 49600,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 51100,
+              "method": "Hill Giants + 23m Ogresses",
+              "direct": true
+            }
+          ]
+        },
+        "RANGED": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 2900,
+              "method": "Chickens",
+              "direct": true
+            },
+            {
+              "xp": 388,
+              "rate": 5400,
+              "method": "Cows",
+              "direct": true
+            },
+            {
+              "xp": 4470,
+              "rate": 11000,
+              "method": "Minotaurs",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 13900,
+              "method": "Minotaurs",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 21500,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 27300,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 166636,
+              "rate": 30100,
+              "method": "Hill Giants",
+              "direct": true
+            },
+            {
+              "xp": 302288,
+              "rate": 27000,
+              "method": "Ogresses",
+              "direct": true
+            },
+            {
+              "xp": 547953,
+              "rate": 30100,
+              "method": "Ogresses",
+              "direct": true
+            },
+            {
+              "xp": 992895,
+              "rate": 33200,
+              "method": "Ogresses",
+              "direct": true
+            },
+            {
+              "xp": 1798808,
+              "rate": 36400,
+              "method": "Ogresses",
+              "direct": true
+            },
+            {
+              "xp": 3258594,
+              "rate": 39500,
+              "method": "Ogresses",
+              "direct": true
+            },
+            {
+              "xp": 5902831,
+              "rate": 42500,
+              "method": "Ogresses",
+              "direct": true
+            },
+            {
+              "xp": 9684577,
+              "rate": 45400,
+              "method": "Ogresses",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 44400,
+              "method": "Ogresses + 17.5m Obor",
+              "direct": true
+            }
+          ]
+        },
+        "PRAYER": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 17000,
+              "method": "Boneyard",
+              "direct": true
+            }
+          ]
+        },
+        "MAGIC": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 15000,
+              "method": "Misc spells",
+              "direct": true
+            },
+            {
+              "xp": 3973,
+              "rate": 33000,
+              "method": "Curse splash",
+              "direct": true
+            },
+            {
+              "xp": 33648,
+              "rate": 44000,
+              "method": "Fire bolt moss giants",
+              "direct": true
+            },
+            {
+              "xp": 247886,
+              "rate": 64000,
+              "method": "Fire blast moss giants",
+              "direct": true
+            }
+          ]
+        },
+        "COOKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 115000,
+              "method": "3t fish 0t cook",
+              "direct": true
+            }
+          ]
+        },
+        "WOODCUTTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 8365,
+              "method": "4t Trees",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 35000,
+              "method": "2t Oaks (steel axe)",
+              "direct": true
+            },
+            {
+              "xp": 5018,
+              "rate": 45000,
+              "method": "2t Oaks (mith axe)",
+              "direct": true
+            },
+            {
+              "xp": 14833,
+              "rate": 60000,
+              "method": "2t Oaks (addy axe)",
+              "direct": true
+            },
+            {
+              "xp": 41171,
+              "rate": 80000,
+              "method": "2t Oaks (rune axe)",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 98000,
+              "method": "2t Oaks (rune axe)",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 105000,
+              "method": "2t Oaks (100% success)",
+              "direct": true
+            }
+          ]
+        },
+        "FISHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 3000,
+              "method": "Shrimp",
+              "direct": true
+            },
+            {
+              "xp": 388,
+              "rate": 5000,
+              "method": "Sardine",
+              "direct": true
+            },
+            {
+              "xp": 1154,
+              "rate": 12000,
+              "method": "Sardine & Herring",
+              "direct": true
+            },
+            {
+              "xp": 4470,
+              "rate": 21000,
+              "method": "Sardine & Herring",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 41000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 50000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 58000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 65000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 71000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 78000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 5902831,
+              "rate": 84000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 90000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            }
+          ]
+        },
+        "FIREMAKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 15000,
+              "method": "Regular logs",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 45000,
+              "method": "Oak logs",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 60000,
+              "method": "Willow logs from 2.66t Woodcutting (77% fm success)",
+              "direct": true
+            },
+            {
+              "xp": 50339,
+              "rate": 65000,
+              "method": "Willow logs from 2.66t Woodcutting (100% fm success)",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 70000,
+              "method": "2t yews + fm",
+              "direct": true
+            }
+          ]
+        },
+        "CRAFTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 15000,
+              "method": "Leather from cows",
+              "direct": true
+            },
+            {
+              "xp": 2746,
+              "rate": 19000,
+              "method": "Unstrung symbols at Varrock Southwest mine",
+              "direct": true
+            },
+            {
+              "xp": 6291,
+              "rate": 19500,
+              "method": "Silver tiaras at Varrock Southwest mine",
+              "direct": true
+            }
+          ]
+        },
+        "SMITHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 38175,
+              "method": "Knight's sword (assumes 20 min completion)",
+              "direct": true
+            },
+            {
+              "xp": 12725,
+              "rate": 16500,
+              "method": "Telegrab nats & Superheating iron (56% mining success)",
+              "direct": true
+            },
+            {
+              "xp": 24463,
+              "rate": 20700,
+              "method": "Telegrab nats & Superheating iron (70% mining success)",
+              "direct": true
+            },
+            {
+              "xp": 50000,
+              "rate": 23300,
+              "method": "Telegrab nats & Superheating iron (80% mining success)",
+              "direct": true
+            },
+            {
+              "xp": 106000,
+              "rate": 25700,
+              "method": "Telegrab nats & Superheating iron (90% mining success)",
+              "direct": true
+            },
+            {
+              "xp": 334700,
+              "rate": 27200,
+              "method": "Telegrab nats & Superheating iron (100% mining success). 151m xp superheating at 32k/hr, 786k telegrabs at 950/hr",
+              "direct": true
+            }
+          ]
+        },
+        "MINING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 4000,
+              "method": "Tin/copper",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 40500,
+              "method": "4t leather double roll at hobgoblin mine",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 45500,
+              "method": "4t leather double roll at hobgoblin mine",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 48000,
+              "method": "3.33t snow mining at al kharid",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 54000,
+              "method": "3.33t snow mining at al kharid",
+              "direct": true
+            },
+            {
+              "xp": 302288,
+              "rate": 60000,
+              "method": "3.33t snow mining at al kharid",
+              "direct": true
+            }
+          ]
+        },
+        "RUNECRAFT": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 5900,
+              "method": "Suicide bodies (banking 1175 ess/hr, 16k/hr while rcing, 13m 0-time lamp xp factored in from all skills)",
+              "direct": true
+            }
+          ]
+        }
+      }
+    },
+    "F2P_LEVEL_3": {
+      "lastUpdated": "29th of April 2025",
+      "skills": {
+        "COOKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 130000,
+              "method": "1t Beef",
+              "direct": true
+            },
+            {
+              "xp": 22406,
+              "rate": 450000,
+              "method": "Wines with Failing",
+              "direct": true
+            },
+            {
+              "xp": 605032,
+              "rate": 500000,
+              "method": "Wines 100% Success Rate",
+              "direct": true
+            }
+          ]
+        },
+        "WOODCUTTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 8365,
+              "method": "4t trees",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 35000,
+              "method": "2t Oaks (steel axe)",
+              "direct": true
+            },
+            {
+              "xp": 5018,
+              "rate": 45000,
+              "method": "2t oaks (mith axe)",
+              "direct": true
+            },
+            {
+              "xp": 14833,
+              "rate": 60000,
+              "method": "2t oaks (addy axe)",
+              "direct": true
+            },
+            {
+              "xp": 41171,
+              "rate": 80000,
+              "method": "2t oaks (rune axe)",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 98000,
+              "method": "2t oaks (rune axe)",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 105000,
+              "method": "2t oaks (100% success)",
+              "direct": true
+            }
+          ]
+        },
+        "FISHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 3000,
+              "method": "Shrimp",
+              "direct": true
+            },
+            {
+              "xp": 388,
+              "rate": 5000,
+              "method": "Sardine & Herring",
+              "direct": true
+            },
+            {
+              "xp": 1154,
+              "rate": 12000,
+              "method": "Sardine & Herring",
+              "direct": true
+            },
+            {
+              "xp": 4470,
+              "rate": 21000,
+              "method": "Sardine & Herring",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 41000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 37224,
+              "rate": 50000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 101333,
+              "rate": 58000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 65000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 737627,
+              "rate": 71000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 1986068,
+              "rate": 78000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 5902831,
+              "rate": 84000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            },
+            {
+              "xp": 13034431,
+              "rate": 90000,
+              "method": "3t fish 0t cook trout+salmon",
+              "direct": true
+            }
+          ]
+        },
+        "FIREMAKING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 20000,
+              "method": "Logs @ GE",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 40000,
+              "method": "Oak logs @ GE",
+              "direct": true
+            },
+            {
+              "xp": 13363,
+              "rate": 100000,
+              "method": "Willow logs @ GE",
+              "direct": true
+            },
+            {
+              "xp": 61512,
+              "rate": 197000,
+              "method": "Maple logs @ GE",
+              "direct": true
+            },
+            {
+              "xp": 273742,
+              "rate": 296000,
+              "method": "Yew logs @ GE",
+              "direct": true
+            }
+          ]
+        },
+        "CRAFTING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 37000,
+              "method": "Leather",
+              "direct": true
+            },
+            {
+              "xp": 4470,
+              "rate": 139000,
+              "method": "Sapphires",
+              "direct": true
+            },
+            {
+              "xp": 9730,
+              "rate": 187650,
+              "method": "Emeralds",
+              "direct": true
+            },
+            {
+              "xp": 20224,
+              "rate": 236300,
+              "method": "Rubies",
+              "direct": true
+            },
+            {
+              "xp": 50339,
+              "rate": 298850,
+              "method": "Diamonds",
+              "direct": true
+            }
+          ]
+        },
+        "SMITHING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 38175,
+              "method": "Knight's Sword",
+              "direct": true
+            },
+            {
+              "xp": 12725,
+              "rate": 59970,
+              "method": "Bronze Platebodies w/ alt",
+              "direct": true
+            },
+            {
+              "xp": 18247,
+              "rate": 119950,
+              "method": "Iron Platebodies w/ alt",
+              "direct": true
+            },
+            {
+              "xp": 83014,
+              "rate": 179900,
+              "method": "Steel Platebodies w/ alt",
+              "direct": true
+            },
+            {
+              "xp": 605032,
+              "rate": 239900,
+              "method": "Mithril Platebodies w/ alt",
+              "direct": true
+            },
+            {
+              "xp": 4385776,
+              "rate": 300000,
+              "method": "Adamant Platebodies w/ alt",
+              "direct": true
+            }
+          ]
+        },
+        "MINING": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 4000,
+              "method": "Tin/copper",
+              "direct": true
+            },
+            {
+              "xp": 2411,
+              "rate": 50750,
+              "method": "3t Iron w/ Cake (All Rocks)",
+              "direct": true
+            },
+            {
+              "xp": 5018,
+              "rate": 53600,
+              "method": "3t Iron w/ Cake (All Rocks)",
+              "direct": true
+            },
+            {
+              "xp": 14833,
+              "rate": 57550,
+              "method": "3t Iron w/ Cake (All Rocks)",
+              "direct": true
+            },
+            {
+              "xp": 41171,
+              "rate": 60900,
+              "method": "3t Iron w/ Cake (Adjacent Rocks)",
+              "direct": true
+            },
+            {
+              "xp": 302288,
+              "rate": 65000,
+              "method": "3t Iron w/ Cake (Adjacent Rocks)",
+              "direct": true
+            }
+          ]
+        },
+        "RUNECRAFT": {
+          "interpolate": false,
+          "rows": [
+            {
+              "xp": 0,
+              "rate": 60000,
+              "method": "Dolo Pvp World Body Tiaras",
+              "direct": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}
