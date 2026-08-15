@@ -354,11 +354,7 @@ public class TempleEhpPlugin extends Plugin
 	void addOverallOverlay()
 	{
 		removeOverallOverlay();
-		BufferedImage overallSkillIcon = skillIconManager.getSkillImage(Skill.OVERALL);
-		if (overallSkillIcon != null)
-		{
-			overlayManager.add(new EhpOverallOverlay(this, config, overallSkillIcon));
-		}
+		overlayManager.add(new EhpOverallOverlay(this, config));
 	}
 
 	void removeOverallOverlay()

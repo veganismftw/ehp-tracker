@@ -4,16 +4,13 @@ import java.awt.Dimension;
 import java.awt.Graphics2D;
 import java.awt.Point;
 import java.awt.Rectangle;
-import java.awt.image.BufferedImage;
 import static net.runelite.api.MenuAction.RUNELITE_OVERLAY_CONFIG;
 import net.runelite.client.ui.FontManager;
 import net.runelite.client.ui.overlay.OverlayPanel;
 import static net.runelite.client.ui.overlay.OverlayManager.OPTION_CONFIGURE;
 import net.runelite.client.ui.overlay.components.ComponentOrientation;
-import net.runelite.client.ui.overlay.components.ImageComponent;
 import net.runelite.client.ui.overlay.components.LineComponent;
 import net.runelite.client.ui.overlay.components.PanelComponent;
-import net.runelite.client.ui.overlay.components.SplitComponent;
 
 final class EhpOverallOverlay extends OverlayPanel
 {
@@ -21,16 +18,14 @@ final class EhpOverallOverlay extends OverlayPanel
 	private static final Rectangle HEADER_BORDER = new Rectangle(2, 1, 4, 0);
 	private final TempleEhpPlugin plugin;
 	private final TempleEhpConfig config;
-	private final BufferedImage icon;
 	private final PanelComponent header = new PanelComponent();
 	private final PanelComponent stats = new PanelComponent();
 
-	EhpOverallOverlay(TempleEhpPlugin plugin, TempleEhpConfig config, BufferedImage icon)
+	EhpOverallOverlay(TempleEhpPlugin plugin, TempleEhpConfig config)
 	{
 		super(plugin);
 		this.plugin = plugin;
 		this.config = config;
-		this.icon = icon;
 
 		panelComponent.setBorder(new Rectangle(BORDER_SIZE, BORDER_SIZE, BORDER_SIZE, BORDER_SIZE));
 		panelComponent.setGap(new Point(0, 2));
@@ -57,13 +52,7 @@ final class EhpOverallOverlay extends OverlayPanel
 		stats.getChildren().clear();
 		stats.getChildren().add(line("EHP gained", UiFormat.ehp(view.getEhpGained())));
 		stats.getChildren().add(line("EHP/h", UiFormat.ehp(view.getEhpPerHour())));
-
-		header.getChildren().add(SplitComponent.builder()
-			.first(new ImageComponent(icon))
-			.second(stats)
-			.orientation(ComponentOrientation.HORIZONTAL)
-			.gap(new Point(4, 0))
-			.build());
+		header.getChildren().add(stats);
 		panelComponent.getChildren().add(header);
 		if (config.showCanvasActiveTime())
 		{
