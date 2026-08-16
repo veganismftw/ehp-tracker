@@ -39,6 +39,40 @@ final class UiFormat
 		return PERCENT.format(value) + "%";
 	}
 
+	static synchronized String playedTime(int minutes)
+	{
+		long safeMinutes = Math.max(0, minutes);
+		long days = safeMinutes / (24 * 60);
+		long hours = (safeMinutes % (24 * 60)) / 60;
+		long remainingMinutes = safeMinutes % 60;
+		if (days > 0)
+		{
+			return INTEGER.format(days) + "d " + hours + "h " + String.format("%02dm", remainingMinutes);
+		}
+		return hours + "h " + String.format("%02dm", remainingMinutes);
+	}
+
+	static String timeTillGoal(int xpRemaining, double xpPerHour)
+	{
+		if (xpRemaining <= 0)
+		{
+			return "0:00:00";
+		}
+		if (xpPerHour <= 0 || !Double.isFinite(xpPerHour))
+		{
+			return "∞";
+		}
+
+		double secondsValue = xpRemaining * 3_600D / xpPerHour;
+		long totalSeconds = secondsValue >= Long.MAX_VALUE
+			? Long.MAX_VALUE
+			: Math.max(0, (long) secondsValue);
+		long totalHours = totalSeconds / 3_600;
+		long minutes = (totalSeconds % 3_600) / 60;
+		long seconds = totalSeconds % 60;
+		return String.format("%d:%02d:%02d", totalHours, minutes, seconds);
+	}
+
 	static String duration(long millis)
 	{
 		Duration duration = Duration.ofMillis(Math.max(0, millis));

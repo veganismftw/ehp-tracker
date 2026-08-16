@@ -11,13 +11,25 @@ public interface TempleEhpConfig extends Config
 {
 	String GROUP = "templeEhpTracker";
 	String GAME_MODE_KEY = "gameMode";
+	String CANVAS_PRIMARY_KEY = "canvasPrimaryMetric";
+	String CANVAS_SECONDARY_KEY = "canvasSecondaryMeasurement";
+	String CANVAS_ICON_KEY = "showCanvasSkillIcon";
+	String CANVAS_PROGRESS_KEY = "showCanvasProgressBar";
+	String CANVAS_ACTIVE_TIME_KEY = "showCanvasActiveTime";
 
 	@ConfigSection(
 		name = "Canvas overlay",
-		description = "Configure per-skill EHP overlays on the game canvas",
+		description = "Configure skill and Total-level EHP overlays on the game canvas",
 		position = 6
 	)
 	String CANVAS_SECTION = "canvasOverlay";
+
+	@ConfigSection(
+		name = "Lifetime summary",
+		description = "Configure offline lifetime estimates in the sidebar",
+		position = 7
+	)
+	String LIFETIME_SECTION = "lifetimeSummary";
 
 	@ConfigItem(
 		keyName = GAME_MODE_KEY,
@@ -56,7 +68,7 @@ public interface TempleEhpConfig extends Config
 	@ConfigItem(
 		keyName = "pauseOnLogout",
 		name = "Pause on logout",
-		description = "Do not include time spent logged out",
+		description = "Do not include time spent logged out; world-hop time remains included",
 		position = 3
 	)
 	default boolean pauseOnLogout()
@@ -99,9 +111,9 @@ public interface TempleEhpConfig extends Config
 	}
 
 	@ConfigItem(
-		keyName = "canvasPrimaryMetric",
+		keyName = CANVAS_PRIMARY_KEY,
 		name = "Primary measurement",
-		description = "Select the first measurement shown on skill canvas overlays",
+		description = "Select the first measurement shown on canvas overlays",
 		position = 8,
 		section = CANVAS_SECTION
 	)
@@ -111,22 +123,34 @@ public interface TempleEhpConfig extends Config
 	}
 
 	@ConfigItem(
-		keyName = "canvasSecondaryMetric",
+		keyName = CANVAS_SECONDARY_KEY,
 		name = "Secondary measurement",
-		description = "Select the second measurement shown on skill canvas overlays",
+		description = "Select the second measurement shown on canvas overlays",
 		position = 9,
 		section = CANVAS_SECTION
 	)
-	default CanvasMetric canvasSecondaryMetric()
+	default CanvasSecondaryMetric canvasSecondaryMeasurement()
 	{
-		return CanvasMetric.EHP_PER_HOUR;
+		return CanvasSecondaryMetric.EHP_PER_HOUR;
 	}
 
 	@ConfigItem(
-		keyName = "showCanvasProgressBar",
-		name = "Show progress bar",
-		description = "Show level progress on skill canvas overlays",
+		keyName = CANVAS_ICON_KEY,
+		name = "Show skill icon",
+		description = "Show the skill or Stats-tab icon on canvas overlays",
 		position = 10,
+		section = CANVAS_SECTION
+	)
+	default boolean showCanvasSkillIcon()
+	{
+		return true;
+	}
+
+	@ConfigItem(
+		keyName = CANVAS_PROGRESS_KEY,
+		name = "Show progress bar",
+		description = "Show level progress on canvas overlays",
+		position = 11,
 		section = CANVAS_SECTION
 	)
 	default boolean showCanvasProgressBar()
@@ -135,14 +159,26 @@ public interface TempleEhpConfig extends Config
 	}
 
 	@ConfigItem(
-		keyName = "showCanvasActiveTime",
+		keyName = CANVAS_ACTIVE_TIME_KEY,
 		name = "Show active time",
 		description = "Show active time on skill and Total level canvas overlays",
-		position = 11,
+		position = 12,
 		section = CANVAS_SECTION
 	)
 	default boolean showCanvasActiveTime()
 	{
 		return true;
+	}
+
+	@ConfigItem(
+		keyName = "showLifetimeSummary",
+		name = "Show lifetime summary",
+		description = "Show locally calculated estimated EHP, time played, and lifetime efficiency. No data is sent anywhere",
+		position = 13,
+		section = LIFETIME_SECTION
+	)
+	default boolean showLifetimeSummary()
+	{
+		return false;
 	}
 }

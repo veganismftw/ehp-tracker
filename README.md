@@ -14,11 +14,13 @@ using the published TempleOSRS skilling rate tables.
   calculated from the exact current XP and integrated across TempleOSRS rate
   breakpoints.
 - Adds per-skill canvas overlays from either a tracker card or the skill-tab
-  context menu. The primary and secondary measurements are independently
-  selectable from EHP gained, EHP/hour, and EHP left; level progress and active
-  time can each be shown or hidden.
+  context menu. The primary measurement is selectable from EHP gained,
+  EHP/hour, EHP left, XP gained, XP/hour, and XP left. The secondary selector
+  offers the same six measurements plus None.
 - Adds a cumulative session overlay by right-clicking Total level in the Skills
-  tab. It shows total EHP gained, total EHP/hour, and optional Active time.
+  tab. It uses the same primary, secondary, icon, progress-bar, and Active-time
+  settings as skill overlays. Its progress bar shows fractional account-level
+  progress toward the current maximum total level.
 - Displays EHP values to two decimal places in both the sidebar and canvas
   overlays.
 - Optionally shows XP gained and XP/hour alongside EHP.
@@ -39,11 +41,47 @@ using the published TempleOSRS skilling rate tables.
   integrated as linearly changing rates.
 - Honors TempleOSRS's struck/zero-time rate rows and displays skills without a
   direct published rate as such. A custom rate can enable any skill.
-- Pauses skill and overall timers after a configurable idle period and,
-  optionally, on logout. Setting the idle period to 0 disables automatic
-  pausing.
+- Uses RuneLite XP Tracker's login-state behavior for skill and overall timers:
+  the optional logout pause is removed when the account returns to the game,
+  while world-hop time remains part of the live session. The configurable idle
+  period remains independent, and setting it to 0 disables automatic pausing.
 - Hides per-skill Active time rows by default; they can be enabled from the
   plugin configuration independently of canvas Active time.
+- Mirrors XP Tracker's compact sidebar interaction: left-click a skill card to
+  collapse it to its progress bar and small skill icon, and hover anywhere on
+  the card to see the current time remaining to the next goal at the session
+  XP/hour rate in `h:mm:ss` format.
+- Lists every sidebar skill measurement on its own row. Skill canvas overlays
+  offer EHP gained, EHP/hour, EHP left, XP gained, XP/hour, and XP left as the
+  primary measurement; the secondary selector adds a None option. Their skill
+  icons, progress bars, and Active time rows can be hidden independently. The
+  canvas width contracts automatically when its icon is hidden or its widest
+  measurement is removed, and canvas-setting changes apply immediately.
+- Includes an opt-in, entirely offline lifetime summary. It displays an
+  estimated total EHP from the bundled rate snapshot, locally reads the
+  Account Summary playtime value when the player has chosen to reveal it, and
+  calculates estimated lifetime efficiency without transmitting or persisting
+  those values. Playtime over 24 hours is displayed as days, hours, and minutes.
+
+## Offline lifetime trial
+
+Enable **Lifetime summary → Show lifetime summary** to display the experimental
+sidebar section. The running plugin makes no request to TempleOSRS, EHP.gg,
+GitHub, the hiscores, or any other external service.
+
+The trial deliberately labels its values **Est. total EHP** and
+**Est. efficiency**. The bundled snapshot currently represents direct rates
+and rate breakpoints, but does not yet encode every TempleOSRS BXP and special
+calculation rule. It must not be presented as canonical Temple total EHP until
+that model is complete and independently validated.
+
+Future TempleOSRS/EHP.gg connectivity is intentionally not implemented in this
+trial. The researched local-first, provider-neutral design is documented in
+[`docs/PROVIDER_ARCHITECTURE.md`](docs/PROVIDER_ARCHITECTURE.md).
+
+Time played is read from RuneLite's local Account Summary client variable. If
+it is unavailable, open Account Summary and reveal Time played. The plugin
+respects that display setting and does not save the value.
 
 ## Rate data
 
@@ -76,10 +114,14 @@ For an in-client check, log into each supported account type, verify the mode
 shown in the sidebar and Rates selector, gain XP across at least one TempleOSRS
 rate breakpoint, exercise edit/clear/reset for several custom skill rates, and
 toggle EHP canvas overlays from both a tracker card and the skill tab. Verify
-both canvas measurement selectors, add and remove the Total level overlay, and
-independently toggle the progress bar and active-time line. Set Pause after to
-0 and confirm that activity continues accumulating until logout or a manual
-reset.
+  all six primary and seven secondary canvas choices, including None, on both a
+  skill overlay and the Total level overlay. Independently toggle the icon,
+  progress bar, and active-time line and verify that each overlay resizes on the
+  next frame. Left-click skill cards to test both compact states and hover their
+  progress bars to verify `h:mm:ss` time to goal. Set Pause after to 0 and
+confirm that activity continues accumulating through a world hop, but pauses
+at the login screen when Pause on logout is enabled. Then confirm that the
+session resumes correctly after logging back in.
 
 ## Plugin Hub readiness
 

@@ -14,6 +14,8 @@ import javax.swing.JMenuItem;
 import javax.swing.JPanel;
 import javax.swing.JPopupMenu;
 import javax.swing.JScrollPane;
+import javax.swing.JSeparator;
+import javax.swing.SwingConstants;
 import javax.swing.border.EmptyBorder;
 import net.runelite.api.Skill;
 import net.runelite.client.game.SkillIconManager;
@@ -34,6 +36,10 @@ final class TrackerPanel extends JPanel
 	private final JLabel xpGained = new JLabel();
 	private final JLabel xpPerHour = new JLabel();
 	private final JLabel activeTime = new JLabel();
+	private final JLabel estimatedTotalEhp = new JLabel();
+	private final JLabel playedTime = new JLabel();
+	private final JLabel lifetimeEfficiency = new JLabel();
+	private final JPanel lifetimeSummary = new JPanel();
 	private final JPanel overallXpRows = new JPanel();
 	private final JPanel skillList = new JPanel();
 	private final Map<Skill, SkillTrackerCard> cards = new EnumMap<>(Skill.class);
@@ -80,7 +86,46 @@ final class TrackerPanel extends JPanel
 		reset.addActionListener(event -> plugin.resetSession());
 		summaryMenu.add(reset);
 		installPopupMenu(summary, summaryMenu);
-		add(summary, BorderLayout.NORTH);
+		lifetimeSummary.setLayout(new BorderLayout(0, 4));
+		lifetimeSummary.setBackground(ColorScheme.DARKER_GRAY_COLOR);
+		lifetimeSummary.setBorder(new EmptyBorder(7, 10, 8, 10));
+		JLabel lifetimeHeading = new JLabel("Lifetime estimate", JLabel.CENTER);
+		lifetimeHeading.setForeground(ColorScheme.LIGHT_GRAY_COLOR);
+		lifetimeHeading.setFont(FontManager.getRunescapeSmallFont());
+		lifetimeHeading.setAlignmentX(Component.CENTER_ALIGNMENT);
+		JSeparator separator = new JSeparator(SwingConstants.HORIZONTAL);
+		separator.setMaximumSize(new Dimension(Integer.MAX_VALUE, 1));
+		JPanel lifetimeHeader = new JPanel();
+		lifetimeHeader.setLayout(new BoxLayout(lifetimeHeader, BoxLayout.Y_AXIS));
+		lifetimeHeader.setOpaque(false);
+		lifetimeHeader.add(lifetimeHeading);
+		lifetimeHeader.add(separator);
+
+		JPanel lifetimeBody = new JPanel(new BorderLayout());
+		lifetimeBody.setOpaque(false);
+		JLabel lifetimeIconSpacer = new JLabel();
+		lifetimeIconSpacer.setPreferredSize(new Dimension(55, 42));
+		lifetimeBody.add(lifetimeIconSpacer, BorderLayout.WEST);
+		JPanel lifetimeMetrics = new JPanel();
+		lifetimeMetrics.setLayout(new BoxLayout(lifetimeMetrics, BoxLayout.Y_AXIS));
+		lifetimeMetrics.setOpaque(false);
+		setSmallFont(estimatedTotalEhp);
+		setSmallFont(playedTime);
+		setSmallFont(lifetimeEfficiency);
+		lifetimeMetrics.add(estimatedTotalEhp);
+		lifetimeMetrics.add(playedTime);
+		lifetimeMetrics.add(lifetimeEfficiency);
+		lifetimeBody.add(lifetimeMetrics, BorderLayout.CENTER);
+		lifetimeSummary.add(lifetimeHeader, BorderLayout.NORTH);
+		lifetimeSummary.add(lifetimeBody, BorderLayout.CENTER);
+		lifetimeSummary.setToolTipText(
+			"Calculated locally from bundled rates. The estimate does not yet model every TempleOSRS BXP or special-function rule. No data is sent.");
+
+		JPanel summaries = new JPanel(new BorderLayout(0, 4));
+		summaries.setOpaque(false);
+		summaries.add(summary, BorderLayout.NORTH);
+		summaries.add(lifetimeSummary, BorderLayout.SOUTH);
+		add(summaries, BorderLayout.NORTH);
 
 		skillList.setLayout(new BoxLayout(skillList, BoxLayout.Y_AXIS));
 		skillList.setOpaque(false);
@@ -95,7 +140,8 @@ final class TrackerPanel extends JPanel
 		add(scrollPane, BorderLayout.CENTER);
 	}
 
-	void update(EhpSession.SessionView view, String modeLabel)
+	void update(EhpSession.SessionView view, String modeLabel,
+		LifetimeEhpCalculator.LifetimeView lifetimeView)
 	{
 		status.setText(view.isInitialized() ? modeLabel : "Log in to begin");
 		ehpGained.setText(htmlLabel("EHP gained", UiFormat.ehp(view.getEhpGained())));
@@ -104,6 +150,24 @@ final class TrackerPanel extends JPanel
 		xpPerHour.setText(htmlLabel("XP/h", UiFormat.integer(view.getXpPerHour())));
 		activeTime.setText(htmlLabel("Active time", UiFormat.duration(view.getActiveMillis())));
 		overallXpRows.setVisible(config.displayMode() == DisplayMode.XP_AND_EHP);
+		lifetimeSummary.setVisible(config.showLifetimeSummary() && view.isInitialized());
+		if (lifetimeView != null)
+		{
+			estimatedTotalEhp.setText(htmlLabel("Est. total EHP", UiFormat.ehp(lifetimeView.getEstimatedEhp())));
+			if (lifetimeView.isPlaytimeAvailable())
+			{
+				playedTime.setText(htmlLabel("Time played", UiFormat.playedTime(lifetimeView.getPlaytimeMinutes())));
+				playedTime.setToolTipText(null);
+				lifetimeEfficiency.setText(htmlLabel(
+					"Est. efficiency", UiFormat.percent(lifetimeView.getEfficiencyPercent())));
+			}
+			else
+			{
+				playedTime.setText(htmlLabel("Time played", "Unavailable"));
+				playedTime.setToolTipText("Open Account Summary and reveal Time played to load this value.");
+				lifetimeEfficiency.setText(htmlLabel("Est. efficiency", "Unavailable"));
+			}
+		}
 
 		skillList.removeAll();
 		for (EhpSession.SkillView skillView : view.getSkills())

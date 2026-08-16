@@ -49,9 +49,10 @@ final class TempleEhpPanel extends PluginPanel
 		add(cards, BorderLayout.CENTER);
 	}
 
-	void refresh(EhpSession.SessionView view, TempleGameMode mode, String modeLabel)
+	void refresh(EhpSession.SessionView view, TempleGameMode mode, String modeLabel,
+		LifetimeEhpCalculator.LifetimeView lifetimeView)
 	{
-		trackerPanel.update(view, modeLabel);
+		trackerPanel.update(view, modeLabel, lifetimeView);
 		ratesPanel.refresh(mode, config.gameMode());
 	}
 

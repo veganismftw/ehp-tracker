@@ -24,17 +24,19 @@ final class EhpInfoBoxOverlay extends OverlayPanel
 	private static final int BORDER_SIZE = 2;
 	private static final Rectangle HEADER_BORDER = new Rectangle(2, 1, 4, 0);
 	private final TempleEhpPlugin plugin;
-	private final TempleEhpConfig config;
+	private final CanvasOverlaySettings settings;
 	private final Skill skill;
 	private final BufferedImage icon;
 	private final PanelComponent header = new PanelComponent();
 	private final PanelComponent stats = new PanelComponent();
+	private int previousLayoutWidth = -1;
 
-	EhpInfoBoxOverlay(TempleEhpPlugin plugin, TempleEhpConfig config, Skill skill, BufferedImage icon)
+	EhpInfoBoxOverlay(TempleEhpPlugin plugin, CanvasOverlaySettings settings,
+		Skill skill, BufferedImage icon)
 	{
 		super(plugin);
 		this.plugin = plugin;
-		this.config = config;
+		this.settings = settings;
 		this.skill = skill;
 		this.icon = icon;
 
@@ -61,20 +63,46 @@ final class EhpInfoBoxOverlay extends OverlayPanel
 		graphics.setFont(FontManager.getRunescapeSmallFont());
 		header.getChildren().clear();
 		stats.getChildren().clear();
-		CanvasMetric primary = config.canvasPrimaryMetric();
-		CanvasMetric secondary = config.canvasSecondaryMetric();
-		stats.getChildren().add(line(primary.getLabel(), primary.format(view)));
-		stats.getChildren().add(line(secondary.getLabel(), secondary.format(view)));
+		CanvasMetric primary = settings.getPrimary();
+		CanvasSecondaryMetric secondarySetting = settings.getSecondary();
+		CanvasMetric secondary = secondarySetting == null ? null : secondarySetting.getMetric();
+		String primaryValue = primary.format(view);
+		String secondaryValue = secondary == null ? null : secondary.format(view);
+		stats.getChildren().add(line(primary.getLabel(), primaryValue));
+		if (secondary != null)
+		{
+			stats.getChildren().add(line(secondary.getLabel(), secondaryValue));
+		}
 
-		header.getChildren().add(SplitComponent.builder()
-			.first(new ImageComponent(icon))
-			.second(stats)
-			.orientation(ComponentOrientation.HORIZONTAL)
-			.gap(new Point(4, 0))
-			.build());
+		boolean showIcon = settings.isShowIcon();
+		int minimumStatsWidth = settings.isShowProgress()
+			? CanvasOverlayLayout.PROGRESS_BAR_MINIMUM_WIDTH : 0;
+		int preferredWidth = CanvasOverlayLayout.preferredWidth(
+			graphics,
+			showIcon ? icon.getWidth() : 0,
+			minimumStatsWidth,
+			primary.getLabel(), primaryValue,
+			secondary == null ? null : secondary.getLabel(), secondaryValue,
+			settings.isShowActiveTime() ? "Active time" : null,
+			settings.isShowActiveTime() ? UiFormat.duration(view.getActiveMillis()) : null);
+		updatePreferredWidth(preferredWidth);
+
+		if (showIcon)
+		{
+			header.getChildren().add(SplitComponent.builder()
+				.first(new ImageComponent(icon))
+				.second(stats)
+				.orientation(ComponentOrientation.HORIZONTAL)
+				.gap(new Point(4, 0))
+				.build());
+		}
+		else
+		{
+			header.getChildren().add(stats);
+		}
 
 		panelComponent.getChildren().add(header);
-		if (config.showCanvasProgressBar())
+		if (settings.isShowProgress())
 		{
 			EhpSkillGoal goal = view.getGoal();
 			ProgressBarComponent progress = new ProgressBarComponent();
@@ -90,7 +118,7 @@ final class EhpInfoBoxOverlay extends OverlayPanel
 			progress.setRightLabel(goal.isMaxGoal() ? "200M" : String.valueOf(goal.getEndLevel()));
 			panelComponent.getChildren().add(progress);
 		}
-		if (config.showCanvasActiveTime())
+		if (settings.isShowActiveTime())
 		{
 			panelComponent.getChildren().add(line("Active time", UiFormat.duration(view.getActiveMillis())));
 		}
@@ -114,5 +142,20 @@ final class EhpInfoBoxOverlay extends OverlayPanel
 			.left(label + ":")
 			.right(value)
 			.build();
+	}
+
+	private void updatePreferredWidth(int width)
+	{
+		if (previousLayoutWidth >= 0 && previousLayoutWidth != width)
+		{
+			Dimension resized = CanvasOverlayLayout.resizeUserWidth(
+				getPreferredSize(), previousLayoutWidth, width);
+			if (resized != null)
+			{
+				setPreferredSize(resized);
+			}
+		}
+		previousLayoutWidth = width;
+		panelComponent.setPreferredSize(new Dimension(width, 0));
 	}
 }

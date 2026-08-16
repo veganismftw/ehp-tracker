@@ -28,7 +28,7 @@ public class SkillSessionTest
 		SkillSession session = new SkillSession();
 		session.initialize(1_000);
 		session.update(1_100, 10_000);
-		session.pause(20_000, 60_000);
+		session.pauseForLogout(20_000, 60_000);
 		session.reconcile(1_500);
 
 		assertEquals(100, session.getXpGained());
@@ -45,5 +45,48 @@ public class SkillSessionTest
 
 		assertEquals(3_600_000, session.getActiveMillis(3_610_000, -1));
 		assertTrue(session.isActive());
+	}
+
+	@Test
+	public void reconciliationAcrossWorldHopKeepsTimerRunning()
+	{
+		SkillSession session = new SkillSession();
+		session.initialize(1_000);
+		session.update(1_100, 10_000);
+
+		// The post-hop XP synchronization must not pause or reset the timer.
+		session.reconcile(1_100);
+		session.update(1_200, 40_000);
+
+		assertEquals(30_000, session.getActiveMillis(40_000, 60_000));
+		assertEquals(200, session.getXpGained());
+		assertTrue(session.isActive());
+	}
+
+	@Test
+	public void resumesLogoutPauseImmediatelyAfterLogin()
+	{
+		SkillSession session = new SkillSession();
+		session.initialize(1_000);
+		session.update(1_100, 10_000);
+		session.pauseForLogout(20_000, -1);
+		session.resumeAfterLogin(100_000, -1);
+
+		assertEquals(40_000, session.getActiveMillis(130_000, -1));
+		assertEquals(100, session.getXpGained());
+		assertTrue(session.isActive());
+	}
+
+	@Test
+	public void loginDoesNotClearAnExpiredIdlePause()
+	{
+		SkillSession session = new SkillSession();
+		session.initialize(1_000);
+		session.update(1_100, 10_000);
+		session.pauseForLogout(20_000, 60_000);
+		session.resumeAfterLogin(80_000, 60_000);
+
+		assertEquals(10_000, session.getActiveMillis(100_000, 60_000));
+		assertFalse(session.isActive());
 	}
 }

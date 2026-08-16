@@ -19,6 +19,8 @@ final class EhpSession
 	private long overallActiveSince;
 	private long overallLastGainAt;
 	private boolean overallActive;
+	private boolean overallPausedForLogout;
+	private boolean previouslyLoggedIn;
 	private boolean initialized;
 
 	@Inject
@@ -42,6 +44,7 @@ final class EhpSession
 		overallActiveSince = 0;
 		overallLastGainAt = 0;
 		overallActive = false;
+		overallPausedForLogout = false;
 		initialized = true;
 	}
 
@@ -98,11 +101,29 @@ final class EhpSession
 		}
 	}
 
-	synchronized void pauseAll(long now, long pauseAfterMillis)
+	synchronized void tickLogout(boolean pauseOnLogout, boolean loggedIn, long now,
+		long pauseAfterMillis)
+	{
+		if (!previouslyLoggedIn && loggedIn)
+		{
+			previouslyLoggedIn = true;
+			resumeAfterLogin(now, pauseAfterMillis);
+		}
+		else if (previouslyLoggedIn && !loggedIn)
+		{
+			previouslyLoggedIn = false;
+			if (pauseOnLogout)
+			{
+				pauseForLogout(now, pauseAfterMillis);
+			}
+		}
+	}
+
+	private void pauseForLogout(long now, long pauseAfterMillis)
 	{
 		for (SkillSession session : sessions.values())
 		{
-			session.pause(now, pauseAfterMillis);
+			session.pauseForLogout(now, pauseAfterMillis);
 		}
 		if (overallActive)
 		{
@@ -111,8 +132,30 @@ final class EhpSession
 			{
 				overallAccumulatedMillis += Math.max(0, now - overallActiveSince);
 				overallActive = false;
+				overallPausedForLogout = true;
 			}
 		}
+	}
+
+	private void resumeAfterLogin(long now, long pauseAfterMillis)
+	{
+		for (SkillSession session : sessions.values())
+		{
+			session.resumeAfterLogin(now, pauseAfterMillis);
+		}
+		if (!overallPausedForLogout)
+		{
+			return;
+		}
+
+		overallPausedForLogout = false;
+		if (pauseAfterMillis >= 0 && now - overallLastGainAt >= pauseAfterMillis)
+		{
+			return;
+		}
+
+		overallActive = true;
+		overallActiveSince = now;
 	}
 
 	synchronized SessionView snapshot(TempleGameMode mode, long now, long pauseAfterMillis)

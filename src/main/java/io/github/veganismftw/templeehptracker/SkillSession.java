@@ -8,6 +8,7 @@ final class SkillSession
 	private long activeSince;
 	private long lastGainAt;
 	private boolean active;
+	private boolean pausedForLogout;
 
 	void initialize(int xp)
 	{
@@ -17,6 +18,7 @@ final class SkillSession
 		activeSince = 0;
 		lastGainAt = 0;
 		active = false;
+		pausedForLogout = false;
 	}
 
 	boolean update(int xp, long now)
@@ -64,14 +66,32 @@ final class SkillSession
 		active = false;
 	}
 
-	void pause(long now, long pauseAfterMillis)
+	void pauseForLogout(long now, long pauseAfterMillis)
 	{
 		applyIdlePause(now, pauseAfterMillis);
 		if (active)
 		{
 			accumulatedMillis += Math.max(0, now - activeSince);
 			active = false;
+			pausedForLogout = true;
 		}
+	}
+
+	void resumeAfterLogin(long now, long pauseAfterMillis)
+	{
+		if (!pausedForLogout)
+		{
+			return;
+		}
+
+		pausedForLogout = false;
+		if (pauseAfterMillis >= 0 && now - lastGainAt >= pauseAfterMillis)
+		{
+			return;
+		}
+
+		active = true;
+		activeSince = now;
 	}
 
 	long getActiveMillis(long now, long pauseAfterMillis)

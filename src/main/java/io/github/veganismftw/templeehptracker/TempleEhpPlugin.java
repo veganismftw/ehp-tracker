@@ -23,6 +23,9 @@ import net.runelite.api.events.MenuEntryAdded;
 import net.runelite.api.events.MenuOpened;
 import net.runelite.api.events.StatChanged;
 import net.runelite.api.gameval.InterfaceID;
+import net.runelite.api.gameval.SpriteID;
+import net.runelite.api.gameval.VarClientID;
+import net.runelite.api.gameval.VarbitID;
 import net.runelite.api.widgets.Widget;
 import net.runelite.api.widgets.WidgetUtil;
 import net.runelite.client.callback.ClientThread;
@@ -30,6 +33,7 @@ import net.runelite.client.config.ConfigManager;
 import net.runelite.client.eventbus.Subscribe;
 import net.runelite.client.events.ConfigChanged;
 import net.runelite.client.game.SkillIconManager;
+import net.runelite.client.game.SpriteManager;
 import net.runelite.client.plugins.Plugin;
 import net.runelite.client.plugins.PluginDescriptor;
 import net.runelite.client.task.Schedule;
@@ -73,6 +77,9 @@ public class TempleEhpPlugin extends Plugin
 	private SkillIconManager skillIconManager;
 
 	@Inject
+	private SpriteManager spriteManager;
+
+	@Inject
 	private TempleEhpConfig config;
 
 	@Inject
@@ -83,6 +90,9 @@ public class TempleEhpPlugin extends Plugin
 
 	@Inject
 	private EhpCalculator calculator;
+
+	@Inject
+	private LifetimeEhpCalculator lifetimeCalculator;
 
 	@Inject
 	private CustomRateStore customRateStore;
@@ -102,6 +112,9 @@ public class TempleEhpPlugin extends Plugin
 	private boolean resetAfterLogin;
 	private volatile Map<Skill, EhpSession.SkillView> latestSkillViews = Collections.emptyMap();
 	private volatile EhpSession.SessionView latestSessionView = EhpSession.SessionView.empty();
+	private volatile int playtimeMinutes;
+	private volatile boolean playtimeAvailable;
+	private final CanvasOverlaySettings canvasOverlaySettings = new CanvasOverlaySettings();
 
 	@Provides
 	TempleEhpConfig provideConfig(ConfigManager configManager)
@@ -112,6 +125,7 @@ public class TempleEhpPlugin extends Plugin
 	@Override
 	protected void startUp()
 	{
+		canvasOverlaySettings.load(config);
 		panel = new TempleEhpPanel(this, config, repository, session, calculator,
 			customRateStore, skillIconManager);
 		pluginIcon = ImageUtil.loadImageResource(getClass(), "/temple-ehp-icon.png");
@@ -142,6 +156,8 @@ public class TempleEhpPlugin extends Plugin
 		removeAllOverlays();
 		latestSkillViews = Collections.emptyMap();
 		latestSessionView = EhpSession.SessionView.empty();
+		playtimeMinutes = 0;
+		playtimeAvailable = false;
 		if (navigationButton != null)
 		{
 			clientToolbar.removeNavigation(navigationButton);
@@ -158,10 +174,8 @@ public class TempleEhpPlugin extends Plugin
 		if (state == GameState.LOGGING_IN || state == GameState.HOPPING)
 		{
 			initializeTicks = 2;
-			if (config.pauseOnLogout())
-			{
-				session.pauseAll(System.currentTimeMillis(), pauseAfterMillis());
-			}
+			// A world hop is part of the live session. Keep active timers running so
+			// EHP/h measures real elapsed time rather than logged-in-only time.
 		}
 		else if (state == GameState.LOGGED_IN)
 		{
@@ -175,10 +189,16 @@ public class TempleEhpPlugin extends Plugin
 			}
 			updateEffectiveMode();
 		}
-		else if (state == GameState.LOGIN_SCREEN && config.pauseOnLogout())
+		else if (state == GameState.LOGIN_SCREEN || state == GameState.LOGIN_SCREEN_AUTHENTICATOR)
 		{
-			session.pauseAll(System.currentTimeMillis(), pauseAfterMillis());
+			playtimeMinutes = 0;
+			playtimeAvailable = false;
 		}
+	}
+
+	static boolean isLoggedInForTracking(GameState state)
+	{
+		return state.getState() >= GameState.LOADING.getState();
 	}
 
 	@Subscribe
@@ -189,6 +209,7 @@ public class TempleEhpPlugin extends Plugin
 			return;
 		}
 		updateEffectiveMode();
+		updatePlaytimeState();
 		if (initializeTicks > 0 && --initializeTicks == 0)
 		{
 			Map<Skill, Integer> currentXp = readCurrentXp();
@@ -222,6 +243,7 @@ public class TempleEhpPlugin extends Plugin
 	{
 		if (TempleEhpConfig.GROUP.equals(event.getGroup()))
 		{
+			canvasOverlaySettings.apply(event);
 			settingsChanged();
 		}
 	}
@@ -306,7 +328,14 @@ public class TempleEhpPlugin extends Plugin
 	@Schedule(period = 1, unit = ChronoUnit.SECONDS)
 	public void onSecond()
 	{
-		session.tick(System.currentTimeMillis(), pauseAfterMillis());
+		long now = System.currentTimeMillis();
+		long pauseAfterMillis = pauseAfterMillis();
+		session.tickLogout(
+			config.pauseOnLogout(),
+			isLoggedInForTracking(client.getGameState()),
+			now,
+			pauseAfterMillis);
+		session.tick(now, pauseAfterMillis);
 		refreshPanel();
 	}
 
@@ -328,6 +357,7 @@ public class TempleEhpPlugin extends Plugin
 		clientThread.invokeLater(() ->
 		{
 			updateEffectiveMode();
+			updatePlaytimeState();
 			TempleEhpPanel currentPanel = panel;
 			if (currentPanel != null)
 			{
@@ -348,17 +378,23 @@ public class TempleEhpPlugin extends Plugin
 	void addOverlay(Skill skill)
 	{
 		removeOverlay(skill);
-		overlayManager.add(new EhpInfoBoxOverlay(this, config, skill, skillIconManager.getSkillImage(skill)));
+		overlayManager.add(new EhpInfoBoxOverlay(
+			this, canvasOverlaySettings, skill, skillIconManager.getSkillImage(skill)));
 	}
 
 	void addOverallOverlay()
 	{
 		removeOverallOverlay();
-		BufferedImage overallSkillIcon = skillIconManager.getSkillImage(Skill.OVERALL);
+		BufferedImage overallSkillIcon = spriteManager.getSprite(overallSpriteId(), 0);
 		if (overallSkillIcon != null)
 		{
-			overlayManager.add(new EhpOverallOverlay(this, config, overallSkillIcon));
+			overlayManager.add(new EhpOverallOverlay(this, canvasOverlaySettings, overallSkillIcon));
 		}
+	}
+
+	static int overallSpriteId()
+	{
+		return SpriteID.SideIcons.STATS;
 	}
 
 	void removeOverallOverlay()
@@ -453,9 +489,32 @@ public class TempleEhpPlugin extends Plugin
 		}
 		latestSkillViews = Collections.unmodifiableMap(skillViews);
 		latestSessionView = view;
+		Map<Skill, Integer> currentXp = new EnumMap<>(Skill.class);
+		for (EhpSession.SkillView skillView : view.getSkills())
+		{
+			currentXp.put(skillView.getSkill(), skillView.getCurrentXp());
+		}
+		LifetimeEhpCalculator.LifetimeView lifetimeView = config.showLifetimeSummary()
+			? lifetimeCalculator.calculate(mode, currentXp, playtimeMinutes, playtimeAvailable)
+			: null;
 		String modeLabel = config.gameMode() == GameModeSetting.AUTO
 			? "Auto: " + mode : mode.toString();
-		SwingUtilities.invokeLater(() -> currentPanel.refresh(view, mode, modeLabel));
+		SwingUtilities.invokeLater(() -> currentPanel.refresh(view, mode, modeLabel, lifetimeView));
+	}
+
+	private void updatePlaytimeState()
+	{
+		if (!config.showLifetimeSummary() || client.getGameState() != GameState.LOGGED_IN)
+		{
+			playtimeMinutes = 0;
+			playtimeAvailable = false;
+			return;
+		}
+
+		boolean displayEnabled = client.getVarbitValue(VarbitID.ACCOUNT_SUMMARY_DISPLAY_PLAYTIME) != 0;
+		int minutes = Math.max(0, client.getVarcIntValue(VarClientID.ACCOUNT_SUMMARY_PLAYTIME));
+		playtimeMinutes = minutes;
+		playtimeAvailable = displayEnabled && minutes > 0;
 	}
 
 	private long pauseAfterMillis()
